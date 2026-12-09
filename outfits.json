@@ -1,0 +1,5021 @@
+[
+  {
+    "id": 1,
+    "slug": "noor-ivory-lehenga",
+    "name": "Noor Ivory Lehenga",
+    "brand": "Aaraya Studio",
+    "designer_house": "Aaraya Studio",
+    "category": "lehenga",
+    "gender": "women",
+    "occasion": "Wedding",
+    "occasions": [
+      "wedding-guest",
+      "sangeet",
+      "festive"
+    ],
+    "vibe_tags": [
+      "old-money",
+      "romantic",
+      "royal-heritage"
+    ],
+    "color": "Ivory",
+    "color_palette": "ivory-gold",
+    "fabric": "Raw Silk",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 4200,
+    "daily_rate": 4200,
+    "security_deposit": 8400,
+    "rating": "4.9",
+    "description": "Architectural ivory silk lehenga featuring silver sequin threadwork, mirror highlights, and a sheer netted dupatta.",
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=800",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "slug": "midnight-tuxedo",
+    "name": "Midnight Tuxedo",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "tuxedo",
+    "gender": "men",
+    "occasion": "Formal",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "minimalist",
+      "old-money",
+      "black-tie"
+    ],
+    "color": "Black",
+    "color_palette": "midnight-black",
+    "fabric": "Italian Wool",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R"
+    ],
+    "pricePerDay": 3200,
+    "daily_rate": 3200,
+    "security_deposit": 6400,
+    "rating": "4.8",
+    "description": "Classic wool-blend double-breasted tuxedo with satin lapels, tailored specifically for black-tie galas and receptions.",
+    "image": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&w=800",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "slug": "emerald-silk-sari",
+    "name": "Emerald Silk Sari",
+    "brand": "Nila House",
+    "designer_house": "Nila House",
+    "category": "sari",
+    "gender": "women",
+    "occasion": "Wedding",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "day-wedding"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "minimalist",
+      "old-money"
+    ],
+    "color": "Green",
+    "color_palette": "emerald",
+    "fabric": "Handloom Organza Silk",
+    "sizes": [
+      "Free Size"
+    ],
+    "pricePerDay": 2800,
+    "daily_rate": 2800,
+    "security_deposit": 5600,
+    "rating": "4.9",
+    "description": "Pre-draped handloom organza silk sari in rich emerald green with intricate zari borders and a sleeveless designer blouse.",
+    "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?q=80&w=800",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "slug": "rouge-sculpted-midi",
+    "name": "Rouge Sculpted Midi",
+    "brand": "Atelier 27",
+    "designer_house": "Atelier 27",
+    "category": "midi-dress",
+    "gender": "women",
+    "occasion": "Cocktail",
+    "occasions": [
+      "cocktail",
+      "reception",
+      "gala"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "dramatic",
+      "romantic"
+    ],
+    "color": "Red",
+    "color_palette": "ruby-red",
+    "fabric": "Satin",
+    "sizes": [
+      "XS",
+      "S",
+      "M"
+    ],
+    "pricePerDay": 2400,
+    "daily_rate": 2400,
+    "security_deposit": 4800,
+    "rating": "4.7",
+    "description": "Deep rouge satin cocktail dress featuring an asymmetric sculpted neckline and flared midi skirt.",
+    "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?q=80&w=800",
+    "featured": true
+  },
+  {
+    "id": 5,
+    "slug": "noor-cobalt-blue-lehenga-5",
+    "name": "Noor Cobalt Lehenga",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "lehenga",
+    "gender": "women",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "sangeet",
+      "festive"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 3985,
+    "daily_rate": 3985,
+    "security_deposit": 7970,
+    "rating": "4.9",
+    "description": "Cobalt lehenga in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and sangeet.",
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80",
+    "featured": true
+  },
+  {
+    "id": 6,
+    "slug": "aabha-plum-silk-sari-6",
+    "name": "Aabha Plum Silk Sari",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "silk-sari",
+    "gender": "women",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "mehendi",
+      "festive"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 4475,
+    "daily_rate": 4475,
+    "security_deposit": 8950,
+    "rating": "4.8",
+    "description": "Plum silk sari in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for wedding guest and mehendi.",
+    "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80",
+    "featured": true
+  },
+  {
+    "id": 7,
+    "slug": "mehr-cobalt-blue-anarkali-set-7",
+    "name": "Mehr Cobalt Anarkali Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "anarkali-set",
+    "gender": "women",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "family-celebration"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 4965,
+    "daily_rate": 4965,
+    "security_deposit": 9930,
+    "rating": "4.7",
+    "description": "Cobalt anarkali set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and festive.",
+    "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80",
+    "featured": true
+  },
+  {
+    "id": 8,
+    "slug": "zar-plum-gown-8",
+    "name": "Zar Plum Gown",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "gown",
+    "gender": "women",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 5455,
+    "daily_rate": 5455,
+    "security_deposit": 10910,
+    "rating": "4.6",
+    "description": "Plum gown in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=80",
+    "featured": true
+  },
+  {
+    "id": 9,
+    "slug": "sunehri-cobalt-blue-sculpted-midi-dress-9",
+    "name": "Sunehri Cobalt Sculpted Midi Dress",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "sculpted-midi-dress",
+    "gender": "women",
+    "occasion": "Cocktail",
+    "occasions": [
+      "cocktail",
+      "reception",
+      "gala"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 5945,
+    "daily_rate": 5945,
+    "security_deposit": 11890,
+    "rating": "4.9",
+    "description": "Cobalt sculpted midi dress in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for cocktail and reception.",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80",
+    "featured": true
+  },
+  {
+    "id": 10,
+    "slug": "nazaakat-plum-cocktail-dress-10",
+    "name": "Nazaakat Plum Cocktail Dress",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "cocktail-dress",
+    "gender": "women",
+    "occasion": "Cocktail",
+    "occasions": [
+      "cocktail",
+      "birthday",
+      "engagement"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 6435,
+    "daily_rate": 6435,
+    "security_deposit": 12870,
+    "rating": "4.8",
+    "description": "Plum cocktail dress in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for cocktail and birthday.",
+    "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=900&q=80",
+    "featured": true
+  },
+  {
+    "id": 11,
+    "slug": "riwaayat-cobalt-blue-kurta-set-11",
+    "name": "Riwaayat Cobalt Kurta Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "kurta-set",
+    "gender": "women",
+    "occasion": "Festive",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 6925,
+    "daily_rate": 6925,
+    "security_deposit": 13850,
+    "rating": "4.7",
+    "description": "Cobalt kurta set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for festive and puja.",
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80",
+    "featured": true
+  },
+  {
+    "id": 12,
+    "slug": "saanjh-plum-resort-co-ord-12",
+    "name": "Saanjh Plum Resort Co-ord",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "resort-co-ord",
+    "gender": "women",
+    "occasion": "Resort",
+    "occasions": [
+      "resort",
+      "holiday",
+      "day-event"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 7415,
+    "daily_rate": 7415,
+    "security_deposit": 14830,
+    "rating": "4.6",
+    "description": "Plum resort co-ord in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for resort and holiday.",
+    "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80",
+    "featured": true
+  },
+  {
+    "id": 13,
+    "slug": "aarohi-cobalt-blue-tailored-suit-13",
+    "name": "Aarohi Cobalt Tailored Suit",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "tailored-suit",
+    "gender": "women",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "reception"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 7905,
+    "daily_rate": 7905,
+    "security_deposit": 15810,
+    "rating": "4.9",
+    "description": "Cobalt tailored suit in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for formal and cocktail.",
+    "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 14,
+    "slug": "shahi-plum-evening-maxi-14",
+    "name": "Shahi Plum Evening Maxi",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "evening-maxi",
+    "gender": "women",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 8395,
+    "daily_rate": 8395,
+    "security_deposit": 16790,
+    "rating": "4.8",
+    "description": "Plum evening maxi in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 15,
+    "slug": "gul-cobalt-blue-embroidered-sharara-15",
+    "name": "Gul Cobalt Embroidered Sharara",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "embroidered-sharara",
+    "gender": "women",
+    "occasion": "Sangeet",
+    "occasions": [
+      "sangeet",
+      "wedding-guest",
+      "festive"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 2785,
+    "daily_rate": 2785,
+    "security_deposit": 5570,
+    "rating": "4.7",
+    "description": "Cobalt embroidered sharara in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for sangeet and wedding guest.",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 16,
+    "slug": "aks-plum-cape-gown-16",
+    "name": "Aks Plum Cape Gown",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "cape-gown",
+    "gender": "women",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "red-carpet"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 3275,
+    "daily_rate": 3275,
+    "security_deposit": 6550,
+    "rating": "4.6",
+    "description": "Plum cape gown in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 17,
+    "slug": "noor-cobalt-blue-lehenga-17",
+    "name": "Noor Cobalt Lehenga",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "lehenga",
+    "gender": "women",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "sangeet",
+      "festive"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 3765,
+    "daily_rate": 3765,
+    "security_deposit": 7530,
+    "rating": "4.9",
+    "description": "Cobalt lehenga in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and sangeet.",
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 18,
+    "slug": "aabha-plum-silk-sari-18",
+    "name": "Aabha Plum Silk Sari",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "silk-sari",
+    "gender": "women",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "mehendi",
+      "festive"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 4255,
+    "daily_rate": 4255,
+    "security_deposit": 8510,
+    "rating": "4.8",
+    "description": "Plum silk sari in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for wedding guest and mehendi.",
+    "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 19,
+    "slug": "mehr-cobalt-blue-anarkali-set-19",
+    "name": "Mehr Cobalt Anarkali Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "anarkali-set",
+    "gender": "women",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "family-celebration"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 4745,
+    "daily_rate": 4745,
+    "security_deposit": 9490,
+    "rating": "4.7",
+    "description": "Cobalt anarkali set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and festive.",
+    "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 20,
+    "slug": "zar-plum-gown-20",
+    "name": "Zar Plum Gown",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "gown",
+    "gender": "women",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 5235,
+    "daily_rate": 5235,
+    "security_deposit": 10470,
+    "rating": "4.6",
+    "description": "Plum gown in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 21,
+    "slug": "sunehri-cobalt-blue-sculpted-midi-dress-21",
+    "name": "Sunehri Cobalt Sculpted Midi Dress",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "sculpted-midi-dress",
+    "gender": "women",
+    "occasion": "Cocktail",
+    "occasions": [
+      "cocktail",
+      "reception",
+      "gala"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 5725,
+    "daily_rate": 5725,
+    "security_deposit": 11450,
+    "rating": "4.9",
+    "description": "Cobalt sculpted midi dress in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for cocktail and reception.",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 22,
+    "slug": "nazaakat-plum-cocktail-dress-22",
+    "name": "Nazaakat Plum Cocktail Dress",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "cocktail-dress",
+    "gender": "women",
+    "occasion": "Cocktail",
+    "occasions": [
+      "cocktail",
+      "birthday",
+      "engagement"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 6215,
+    "daily_rate": 6215,
+    "security_deposit": 12430,
+    "rating": "4.8",
+    "description": "Plum cocktail dress in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for cocktail and birthday.",
+    "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 23,
+    "slug": "riwaayat-cobalt-blue-kurta-set-23",
+    "name": "Riwaayat Cobalt Kurta Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "kurta-set",
+    "gender": "women",
+    "occasion": "Festive",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 6705,
+    "daily_rate": 6705,
+    "security_deposit": 13410,
+    "rating": "4.7",
+    "description": "Cobalt kurta set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for festive and puja.",
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 24,
+    "slug": "saanjh-plum-resort-co-ord-24",
+    "name": "Saanjh Plum Resort Co-ord",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "resort-co-ord",
+    "gender": "women",
+    "occasion": "Resort",
+    "occasions": [
+      "resort",
+      "holiday",
+      "day-event"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 7195,
+    "daily_rate": 7195,
+    "security_deposit": 14390,
+    "rating": "4.6",
+    "description": "Plum resort co-ord in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for resort and holiday.",
+    "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 25,
+    "slug": "aarohi-cobalt-blue-tailored-suit-25",
+    "name": "Aarohi Cobalt Tailored Suit",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "tailored-suit",
+    "gender": "women",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "reception"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 7685,
+    "daily_rate": 7685,
+    "security_deposit": 15370,
+    "rating": "4.9",
+    "description": "Cobalt tailored suit in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for formal and cocktail.",
+    "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 26,
+    "slug": "shahi-plum-evening-maxi-26",
+    "name": "Shahi Plum Evening Maxi",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "evening-maxi",
+    "gender": "women",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 8175,
+    "daily_rate": 8175,
+    "security_deposit": 16350,
+    "rating": "4.8",
+    "description": "Plum evening maxi in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 27,
+    "slug": "gul-cobalt-blue-embroidered-sharara-27",
+    "name": "Gul Cobalt Embroidered Sharara",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "embroidered-sharara",
+    "gender": "women",
+    "occasion": "Sangeet",
+    "occasions": [
+      "sangeet",
+      "wedding-guest",
+      "festive"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 2565,
+    "daily_rate": 2565,
+    "security_deposit": 5130,
+    "rating": "4.7",
+    "description": "Cobalt embroidered sharara in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for sangeet and wedding guest.",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 28,
+    "slug": "aks-plum-cape-gown-28",
+    "name": "Aks Plum Cape Gown",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "cape-gown",
+    "gender": "women",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "red-carpet"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 3055,
+    "daily_rate": 3055,
+    "security_deposit": 6110,
+    "rating": "4.6",
+    "description": "Plum cape gown in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 29,
+    "slug": "noor-cobalt-blue-lehenga-29",
+    "name": "Noor Cobalt Lehenga",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "lehenga",
+    "gender": "women",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "sangeet",
+      "festive"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 3545,
+    "daily_rate": 3545,
+    "security_deposit": 7090,
+    "rating": "4.9",
+    "description": "Cobalt lehenga in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and sangeet.",
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 30,
+    "slug": "aabha-plum-silk-sari-30",
+    "name": "Aabha Plum Silk Sari",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "silk-sari",
+    "gender": "women",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "mehendi",
+      "festive"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 4035,
+    "daily_rate": 4035,
+    "security_deposit": 8070,
+    "rating": "4.8",
+    "description": "Plum silk sari in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for wedding guest and mehendi.",
+    "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 31,
+    "slug": "mehr-cobalt-blue-anarkali-set-31",
+    "name": "Mehr Cobalt Anarkali Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "anarkali-set",
+    "gender": "women",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "family-celebration"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 4525,
+    "daily_rate": 4525,
+    "security_deposit": 9050,
+    "rating": "4.7",
+    "description": "Cobalt anarkali set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and festive.",
+    "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 32,
+    "slug": "zar-plum-gown-32",
+    "name": "Zar Plum Gown",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "gown",
+    "gender": "women",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 5015,
+    "daily_rate": 5015,
+    "security_deposit": 10030,
+    "rating": "4.6",
+    "description": "Plum gown in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 33,
+    "slug": "sunehri-cobalt-blue-sculpted-midi-dress-33",
+    "name": "Sunehri Cobalt Sculpted Midi Dress",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "sculpted-midi-dress",
+    "gender": "women",
+    "occasion": "Cocktail",
+    "occasions": [
+      "cocktail",
+      "reception",
+      "gala"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 5505,
+    "daily_rate": 5505,
+    "security_deposit": 11010,
+    "rating": "4.9",
+    "description": "Cobalt sculpted midi dress in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for cocktail and reception.",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 34,
+    "slug": "nazaakat-plum-cocktail-dress-34",
+    "name": "Nazaakat Plum Cocktail Dress",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "cocktail-dress",
+    "gender": "women",
+    "occasion": "Cocktail",
+    "occasions": [
+      "cocktail",
+      "birthday",
+      "engagement"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 5995,
+    "daily_rate": 5995,
+    "security_deposit": 11990,
+    "rating": "4.8",
+    "description": "Plum cocktail dress in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for cocktail and birthday.",
+    "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 35,
+    "slug": "riwaayat-cobalt-blue-kurta-set-35",
+    "name": "Riwaayat Cobalt Kurta Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "kurta-set",
+    "gender": "women",
+    "occasion": "Festive",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 6485,
+    "daily_rate": 6485,
+    "security_deposit": 12970,
+    "rating": "4.7",
+    "description": "Cobalt kurta set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for festive and puja.",
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 36,
+    "slug": "saanjh-plum-resort-co-ord-36",
+    "name": "Saanjh Plum Resort Co-ord",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "resort-co-ord",
+    "gender": "women",
+    "occasion": "Resort",
+    "occasions": [
+      "resort",
+      "holiday",
+      "day-event"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 6975,
+    "daily_rate": 6975,
+    "security_deposit": 13950,
+    "rating": "4.6",
+    "description": "Plum resort co-ord in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for resort and holiday.",
+    "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 37,
+    "slug": "aarohi-cobalt-blue-tailored-suit-37",
+    "name": "Aarohi Cobalt Tailored Suit",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "tailored-suit",
+    "gender": "women",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "reception"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 7465,
+    "daily_rate": 7465,
+    "security_deposit": 14930,
+    "rating": "4.9",
+    "description": "Cobalt tailored suit in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for formal and cocktail.",
+    "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 38,
+    "slug": "shahi-plum-evening-maxi-38",
+    "name": "Shahi Plum Evening Maxi",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "evening-maxi",
+    "gender": "women",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 7955,
+    "daily_rate": 7955,
+    "security_deposit": 15910,
+    "rating": "4.8",
+    "description": "Plum evening maxi in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 39,
+    "slug": "gul-cobalt-blue-embroidered-sharara-39",
+    "name": "Gul Cobalt Embroidered Sharara",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "embroidered-sharara",
+    "gender": "women",
+    "occasion": "Sangeet",
+    "occasions": [
+      "sangeet",
+      "wedding-guest",
+      "festive"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 8445,
+    "daily_rate": 8445,
+    "security_deposit": 16890,
+    "rating": "4.7",
+    "description": "Cobalt embroidered sharara in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for sangeet and wedding guest.",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 40,
+    "slug": "aks-plum-cape-gown-40",
+    "name": "Aks Plum Cape Gown",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "cape-gown",
+    "gender": "women",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "red-carpet"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 2835,
+    "daily_rate": 2835,
+    "security_deposit": 5670,
+    "rating": "4.6",
+    "description": "Plum cape gown in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 41,
+    "slug": "noor-cobalt-blue-lehenga-41",
+    "name": "Noor Cobalt Lehenga",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "lehenga",
+    "gender": "women",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "sangeet",
+      "festive"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 3325,
+    "daily_rate": 3325,
+    "security_deposit": 6650,
+    "rating": "4.9",
+    "description": "Cobalt lehenga in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and sangeet.",
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 42,
+    "slug": "aabha-plum-silk-sari-42",
+    "name": "Aabha Plum Silk Sari",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "silk-sari",
+    "gender": "women",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "mehendi",
+      "festive"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 3815,
+    "daily_rate": 3815,
+    "security_deposit": 7630,
+    "rating": "4.8",
+    "description": "Plum silk sari in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for wedding guest and mehendi.",
+    "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 43,
+    "slug": "mehr-cobalt-blue-anarkali-set-43",
+    "name": "Mehr Cobalt Anarkali Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "anarkali-set",
+    "gender": "women",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "family-celebration"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 4305,
+    "daily_rate": 4305,
+    "security_deposit": 8610,
+    "rating": "4.7",
+    "description": "Cobalt anarkali set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and festive.",
+    "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 44,
+    "slug": "zar-plum-gown-44",
+    "name": "Zar Plum Gown",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "gown",
+    "gender": "women",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 4795,
+    "daily_rate": 4795,
+    "security_deposit": 9590,
+    "rating": "4.6",
+    "description": "Plum gown in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 45,
+    "slug": "sunehri-cobalt-blue-sculpted-midi-dress-45",
+    "name": "Sunehri Cobalt Sculpted Midi Dress",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "sculpted-midi-dress",
+    "gender": "women",
+    "occasion": "Cocktail",
+    "occasions": [
+      "cocktail",
+      "reception",
+      "gala"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 5285,
+    "daily_rate": 5285,
+    "security_deposit": 10570,
+    "rating": "4.9",
+    "description": "Cobalt sculpted midi dress in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for cocktail and reception.",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 46,
+    "slug": "nazaakat-plum-cocktail-dress-46",
+    "name": "Nazaakat Plum Cocktail Dress",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "cocktail-dress",
+    "gender": "women",
+    "occasion": "Cocktail",
+    "occasions": [
+      "cocktail",
+      "birthday",
+      "engagement"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 5775,
+    "daily_rate": 5775,
+    "security_deposit": 11550,
+    "rating": "4.8",
+    "description": "Plum cocktail dress in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for cocktail and birthday.",
+    "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 47,
+    "slug": "riwaayat-cobalt-blue-kurta-set-47",
+    "name": "Riwaayat Cobalt Kurta Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "kurta-set",
+    "gender": "women",
+    "occasion": "Festive",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 6265,
+    "daily_rate": 6265,
+    "security_deposit": 12530,
+    "rating": "4.7",
+    "description": "Cobalt kurta set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for festive and puja.",
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 48,
+    "slug": "saanjh-plum-resort-co-ord-48",
+    "name": "Saanjh Plum Resort Co-ord",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "resort-co-ord",
+    "gender": "women",
+    "occasion": "Resort",
+    "occasions": [
+      "resort",
+      "holiday",
+      "day-event"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 6755,
+    "daily_rate": 6755,
+    "security_deposit": 13510,
+    "rating": "4.6",
+    "description": "Plum resort co-ord in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for resort and holiday.",
+    "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 49,
+    "slug": "aarohi-cobalt-blue-tailored-suit-49",
+    "name": "Aarohi Cobalt Tailored Suit",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "tailored-suit",
+    "gender": "women",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "reception"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 7245,
+    "daily_rate": 7245,
+    "security_deposit": 14490,
+    "rating": "4.9",
+    "description": "Cobalt tailored suit in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for formal and cocktail.",
+    "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 50,
+    "slug": "shahi-plum-evening-maxi-50",
+    "name": "Shahi Plum Evening Maxi",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "evening-maxi",
+    "gender": "women",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 7735,
+    "daily_rate": 7735,
+    "security_deposit": 15470,
+    "rating": "4.8",
+    "description": "Plum evening maxi in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 51,
+    "slug": "gul-cobalt-blue-embroidered-sharara-51",
+    "name": "Gul Cobalt Embroidered Sharara",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "embroidered-sharara",
+    "gender": "women",
+    "occasion": "Sangeet",
+    "occasions": [
+      "sangeet",
+      "wedding-guest",
+      "festive"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 8225,
+    "daily_rate": 8225,
+    "security_deposit": 16450,
+    "rating": "4.7",
+    "description": "Cobalt embroidered sharara in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for sangeet and wedding guest.",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 52,
+    "slug": "aks-plum-cape-gown-52",
+    "name": "Aks Plum Cape Gown",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "cape-gown",
+    "gender": "women",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "red-carpet"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 2615,
+    "daily_rate": 2615,
+    "security_deposit": 5230,
+    "rating": "4.6",
+    "description": "Plum cape gown in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 53,
+    "slug": "noor-cobalt-blue-lehenga-53",
+    "name": "Noor Cobalt Lehenga",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "lehenga",
+    "gender": "women",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "sangeet",
+      "festive"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 3105,
+    "daily_rate": 3105,
+    "security_deposit": 6210,
+    "rating": "4.9",
+    "description": "Cobalt lehenga in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and sangeet.",
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 54,
+    "slug": "aabha-plum-silk-sari-54",
+    "name": "Aabha Plum Silk Sari",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "silk-sari",
+    "gender": "women",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "mehendi",
+      "festive"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 3595,
+    "daily_rate": 3595,
+    "security_deposit": 7190,
+    "rating": "4.8",
+    "description": "Plum silk sari in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for wedding guest and mehendi.",
+    "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 55,
+    "slug": "mehr-cobalt-blue-anarkali-set-55",
+    "name": "Mehr Cobalt Anarkali Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "anarkali-set",
+    "gender": "women",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "family-celebration"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 4085,
+    "daily_rate": 4085,
+    "security_deposit": 8170,
+    "rating": "4.7",
+    "description": "Cobalt anarkali set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and festive.",
+    "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 56,
+    "slug": "zar-plum-gown-56",
+    "name": "Zar Plum Gown",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "gown",
+    "gender": "women",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 4575,
+    "daily_rate": 4575,
+    "security_deposit": 9150,
+    "rating": "4.6",
+    "description": "Plum gown in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 57,
+    "slug": "sunehri-cobalt-blue-sculpted-midi-dress-57",
+    "name": "Sunehri Cobalt Sculpted Midi Dress",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "sculpted-midi-dress",
+    "gender": "women",
+    "occasion": "Cocktail",
+    "occasions": [
+      "cocktail",
+      "reception",
+      "gala"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 5065,
+    "daily_rate": 5065,
+    "security_deposit": 10130,
+    "rating": "4.9",
+    "description": "Cobalt sculpted midi dress in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for cocktail and reception.",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 58,
+    "slug": "nazaakat-plum-cocktail-dress-58",
+    "name": "Nazaakat Plum Cocktail Dress",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "cocktail-dress",
+    "gender": "women",
+    "occasion": "Cocktail",
+    "occasions": [
+      "cocktail",
+      "birthday",
+      "engagement"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 5555,
+    "daily_rate": 5555,
+    "security_deposit": 11110,
+    "rating": "4.8",
+    "description": "Plum cocktail dress in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for cocktail and birthday.",
+    "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 59,
+    "slug": "riwaayat-cobalt-blue-kurta-set-59",
+    "name": "Riwaayat Cobalt Kurta Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "kurta-set",
+    "gender": "women",
+    "occasion": "Festive",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 6045,
+    "daily_rate": 6045,
+    "security_deposit": 12090,
+    "rating": "4.7",
+    "description": "Cobalt kurta set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for festive and puja.",
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 60,
+    "slug": "saanjh-plum-resort-co-ord-60",
+    "name": "Saanjh Plum Resort Co-ord",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "resort-co-ord",
+    "gender": "women",
+    "occasion": "Resort",
+    "occasions": [
+      "resort",
+      "holiday",
+      "day-event"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 6535,
+    "daily_rate": 6535,
+    "security_deposit": 13070,
+    "rating": "4.6",
+    "description": "Plum resort co-ord in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for resort and holiday.",
+    "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 61,
+    "slug": "aarohi-cobalt-blue-tailored-suit-61",
+    "name": "Aarohi Cobalt Tailored Suit",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "tailored-suit",
+    "gender": "women",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "reception"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 7025,
+    "daily_rate": 7025,
+    "security_deposit": 14050,
+    "rating": "4.9",
+    "description": "Cobalt tailored suit in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for formal and cocktail.",
+    "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 62,
+    "slug": "shahi-plum-evening-maxi-62",
+    "name": "Shahi Plum Evening Maxi",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "evening-maxi",
+    "gender": "women",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 7515,
+    "daily_rate": 7515,
+    "security_deposit": 15030,
+    "rating": "4.8",
+    "description": "Plum evening maxi in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 63,
+    "slug": "gul-cobalt-blue-embroidered-sharara-63",
+    "name": "Gul Cobalt Embroidered Sharara",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "embroidered-sharara",
+    "gender": "women",
+    "occasion": "Sangeet",
+    "occasions": [
+      "sangeet",
+      "wedding-guest",
+      "festive"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 8005,
+    "daily_rate": 8005,
+    "security_deposit": 16010,
+    "rating": "4.7",
+    "description": "Cobalt embroidered sharara in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for sangeet and wedding guest.",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 64,
+    "slug": "aks-plum-cape-gown-64",
+    "name": "Aks Plum Cape Gown",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "cape-gown",
+    "gender": "women",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "red-carpet"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 8495,
+    "daily_rate": 8495,
+    "security_deposit": 16990,
+    "rating": "4.6",
+    "description": "Plum cape gown in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 65,
+    "slug": "noor-cobalt-blue-lehenga-65",
+    "name": "Noor Cobalt Lehenga",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "lehenga",
+    "gender": "women",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "sangeet",
+      "festive"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 2885,
+    "daily_rate": 2885,
+    "security_deposit": 5770,
+    "rating": "4.9",
+    "description": "Cobalt lehenga in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and sangeet.",
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 66,
+    "slug": "aabha-plum-silk-sari-66",
+    "name": "Aabha Plum Silk Sari",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "silk-sari",
+    "gender": "women",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "mehendi",
+      "festive"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 3375,
+    "daily_rate": 3375,
+    "security_deposit": 6750,
+    "rating": "4.8",
+    "description": "Plum silk sari in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for wedding guest and mehendi.",
+    "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 67,
+    "slug": "mehr-cobalt-blue-anarkali-set-67",
+    "name": "Mehr Cobalt Anarkali Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "anarkali-set",
+    "gender": "women",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "family-celebration"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 3865,
+    "daily_rate": 3865,
+    "security_deposit": 7730,
+    "rating": "4.7",
+    "description": "Cobalt anarkali set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and festive.",
+    "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 68,
+    "slug": "zar-plum-gown-68",
+    "name": "Zar Plum Gown",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "gown",
+    "gender": "women",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 4355,
+    "daily_rate": 4355,
+    "security_deposit": 8710,
+    "rating": "4.6",
+    "description": "Plum gown in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 69,
+    "slug": "sunehri-cobalt-blue-sculpted-midi-dress-69",
+    "name": "Sunehri Cobalt Sculpted Midi Dress",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "sculpted-midi-dress",
+    "gender": "women",
+    "occasion": "Cocktail",
+    "occasions": [
+      "cocktail",
+      "reception",
+      "gala"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 4845,
+    "daily_rate": 4845,
+    "security_deposit": 9690,
+    "rating": "4.9",
+    "description": "Cobalt sculpted midi dress in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for cocktail and reception.",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 70,
+    "slug": "nazaakat-plum-cocktail-dress-70",
+    "name": "Nazaakat Plum Cocktail Dress",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "cocktail-dress",
+    "gender": "women",
+    "occasion": "Cocktail",
+    "occasions": [
+      "cocktail",
+      "birthday",
+      "engagement"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 5335,
+    "daily_rate": 5335,
+    "security_deposit": 10670,
+    "rating": "4.8",
+    "description": "Plum cocktail dress in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for cocktail and birthday.",
+    "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 71,
+    "slug": "riwaayat-cobalt-blue-kurta-set-71",
+    "name": "Riwaayat Cobalt Kurta Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "kurta-set",
+    "gender": "women",
+    "occasion": "Festive",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 5825,
+    "daily_rate": 5825,
+    "security_deposit": 11650,
+    "rating": "4.7",
+    "description": "Cobalt kurta set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for festive and puja.",
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 72,
+    "slug": "saanjh-plum-resort-co-ord-72",
+    "name": "Saanjh Plum Resort Co-ord",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "resort-co-ord",
+    "gender": "women",
+    "occasion": "Resort",
+    "occasions": [
+      "resort",
+      "holiday",
+      "day-event"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 6315,
+    "daily_rate": 6315,
+    "security_deposit": 12630,
+    "rating": "4.6",
+    "description": "Plum resort co-ord in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for resort and holiday.",
+    "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 73,
+    "slug": "aarohi-cobalt-blue-tailored-suit-73",
+    "name": "Aarohi Cobalt Tailored Suit",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "tailored-suit",
+    "gender": "women",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "reception"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 6805,
+    "daily_rate": 6805,
+    "security_deposit": 13610,
+    "rating": "4.9",
+    "description": "Cobalt tailored suit in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for formal and cocktail.",
+    "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 74,
+    "slug": "shahi-plum-evening-maxi-74",
+    "name": "Shahi Plum Evening Maxi",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "evening-maxi",
+    "gender": "women",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 7295,
+    "daily_rate": 7295,
+    "security_deposit": 14590,
+    "rating": "4.8",
+    "description": "Plum evening maxi in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 75,
+    "slug": "gul-cobalt-blue-embroidered-sharara-75",
+    "name": "Gul Cobalt Embroidered Sharara",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "embroidered-sharara",
+    "gender": "women",
+    "occasion": "Sangeet",
+    "occasions": [
+      "sangeet",
+      "wedding-guest",
+      "festive"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 7785,
+    "daily_rate": 7785,
+    "security_deposit": 15570,
+    "rating": "4.7",
+    "description": "Cobalt embroidered sharara in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for sangeet and wedding guest.",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 76,
+    "slug": "aks-plum-cape-gown-76",
+    "name": "Aks Plum Cape Gown",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "cape-gown",
+    "gender": "women",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "red-carpet"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "pricePerDay": 8275,
+    "daily_rate": 8275,
+    "security_deposit": 16550,
+    "rating": "4.6",
+    "description": "Plum cape gown in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 77,
+    "slug": "noor-cobalt-blue-sherwani-77",
+    "name": "Noor Cobalt Sherwani",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "sherwani",
+    "gender": "men",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "sangeet",
+      "festive"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 2409,
+    "daily_rate": 2409,
+    "security_deposit": 4818,
+    "rating": "4.9",
+    "description": "Cobalt sherwani in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and sangeet.",
+    "image": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 78,
+    "slug": "aabha-plum-bandhgala-78",
+    "name": "Aabha Plum Bandhgala",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "bandhgala",
+    "gender": "men",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "reception",
+      "festive"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 2899,
+    "daily_rate": 2899,
+    "security_deposit": 5798,
+    "rating": "4.8",
+    "description": "Plum bandhgala in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for wedding guest and reception.",
+    "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 79,
+    "slug": "mehr-cobalt-blue-tuxedo-79",
+    "name": "Mehr Cobalt Tuxedo",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "tuxedo",
+    "gender": "men",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 3389,
+    "daily_rate": 3389,
+    "security_deposit": 6778,
+    "rating": "4.7",
+    "description": "Cobalt tuxedo in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1593032465175-481ac7f401a0?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 80,
+    "slug": "zar-plum-tailored-suit-80",
+    "name": "Zar Plum Tailored Suit",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "tailored-suit",
+    "gender": "men",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "black-tie",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 3879,
+    "daily_rate": 3879,
+    "security_deposit": 7758,
+    "rating": "4.6",
+    "description": "Plum tailored suit in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for formal and black tie.",
+    "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 81,
+    "slug": "sunehri-cobalt-blue-kurta-set-81",
+    "name": "Sunehri Cobalt Kurta Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "kurta-set",
+    "gender": "men",
+    "occasion": "Festive",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 4369,
+    "daily_rate": 4369,
+    "security_deposit": 8738,
+    "rating": "4.9",
+    "description": "Cobalt kurta set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for festive and puja.",
+    "image": "https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 82,
+    "slug": "nazaakat-plum-structured-blazer-82",
+    "name": "Nazaakat Plum Structured Blazer",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "structured-blazer",
+    "gender": "men",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "work-event"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 4859,
+    "daily_rate": 4859,
+    "security_deposit": 9718,
+    "rating": "4.8",
+    "description": "Plum structured blazer in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for formal and cocktail.",
+    "image": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 83,
+    "slug": "riwaayat-cobalt-blue-resort-co-ord-83",
+    "name": "Riwaayat Cobalt Resort Co-ord",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "resort-co-ord",
+    "gender": "men",
+    "occasion": "Resort",
+    "occasions": [
+      "resort",
+      "holiday",
+      "day-event"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 5349,
+    "daily_rate": 5349,
+    "security_deposit": 10698,
+    "rating": "4.7",
+    "description": "Cobalt resort co-ord in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for resort and holiday.",
+    "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 84,
+    "slug": "saanjh-plum-velvet-dinner-jacket-84",
+    "name": "Saanjh Plum Velvet Dinner Jacket",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "velvet-dinner-jacket",
+    "gender": "men",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 5839,
+    "daily_rate": 5839,
+    "security_deposit": 11678,
+    "rating": "4.6",
+    "description": "Plum velvet dinner jacket in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1593032465175-481ac7f401a0?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 85,
+    "slug": "aarohi-cobalt-blue-nehru-jacket-set-85",
+    "name": "Aarohi Cobalt Nehru Jacket Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "nehru-jacket-set",
+    "gender": "men",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "family-celebration"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 6329,
+    "daily_rate": 6329,
+    "security_deposit": 12658,
+    "rating": "4.9",
+    "description": "Cobalt nehru jacket set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and festive.",
+    "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 86,
+    "slug": "shahi-plum-formal-three-piece-86",
+    "name": "Shahi Plum Formal Three-Piece",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "formal-three-piece",
+    "gender": "men",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "black-tie",
+      "gala"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 6819,
+    "daily_rate": 6819,
+    "security_deposit": 13638,
+    "rating": "4.8",
+    "description": "Plum formal three-piece in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for formal and black tie.",
+    "image": "https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 87,
+    "slug": "gul-cobalt-blue-sherwani-87",
+    "name": "Gul Cobalt Sherwani",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "sherwani",
+    "gender": "men",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "sangeet",
+      "festive"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 7309,
+    "daily_rate": 7309,
+    "security_deposit": 14618,
+    "rating": "4.7",
+    "description": "Cobalt sherwani in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and sangeet.",
+    "image": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 88,
+    "slug": "aks-plum-bandhgala-88",
+    "name": "Aks Plum Bandhgala",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "bandhgala",
+    "gender": "men",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "reception",
+      "festive"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 7799,
+    "daily_rate": 7799,
+    "security_deposit": 15598,
+    "rating": "4.6",
+    "description": "Plum bandhgala in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for wedding guest and reception.",
+    "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 89,
+    "slug": "noor-cobalt-blue-tuxedo-89",
+    "name": "Noor Cobalt Tuxedo",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "tuxedo",
+    "gender": "men",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 8289,
+    "daily_rate": 8289,
+    "security_deposit": 16578,
+    "rating": "4.9",
+    "description": "Cobalt tuxedo in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1593032465175-481ac7f401a0?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 90,
+    "slug": "aabha-plum-tailored-suit-90",
+    "name": "Aabha Plum Tailored Suit",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "tailored-suit",
+    "gender": "men",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "black-tie",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 2679,
+    "daily_rate": 2679,
+    "security_deposit": 5358,
+    "rating": "4.8",
+    "description": "Plum tailored suit in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for formal and black tie.",
+    "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 91,
+    "slug": "mehr-cobalt-blue-kurta-set-91",
+    "name": "Mehr Cobalt Kurta Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "kurta-set",
+    "gender": "men",
+    "occasion": "Festive",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 3169,
+    "daily_rate": 3169,
+    "security_deposit": 6338,
+    "rating": "4.7",
+    "description": "Cobalt kurta set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for festive and puja.",
+    "image": "https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 92,
+    "slug": "zar-plum-structured-blazer-92",
+    "name": "Zar Plum Structured Blazer",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "structured-blazer",
+    "gender": "men",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "work-event"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 3659,
+    "daily_rate": 3659,
+    "security_deposit": 7318,
+    "rating": "4.6",
+    "description": "Plum structured blazer in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for formal and cocktail.",
+    "image": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 93,
+    "slug": "sunehri-cobalt-blue-resort-co-ord-93",
+    "name": "Sunehri Cobalt Resort Co-ord",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "resort-co-ord",
+    "gender": "men",
+    "occasion": "Resort",
+    "occasions": [
+      "resort",
+      "holiday",
+      "day-event"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 4149,
+    "daily_rate": 4149,
+    "security_deposit": 8298,
+    "rating": "4.9",
+    "description": "Cobalt resort co-ord in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for resort and holiday.",
+    "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 94,
+    "slug": "nazaakat-plum-velvet-dinner-jacket-94",
+    "name": "Nazaakat Plum Velvet Dinner Jacket",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "velvet-dinner-jacket",
+    "gender": "men",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 4639,
+    "daily_rate": 4639,
+    "security_deposit": 9278,
+    "rating": "4.8",
+    "description": "Plum velvet dinner jacket in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1593032465175-481ac7f401a0?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 95,
+    "slug": "riwaayat-cobalt-blue-nehru-jacket-set-95",
+    "name": "Riwaayat Cobalt Nehru Jacket Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "nehru-jacket-set",
+    "gender": "men",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "family-celebration"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 5129,
+    "daily_rate": 5129,
+    "security_deposit": 10258,
+    "rating": "4.7",
+    "description": "Cobalt nehru jacket set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and festive.",
+    "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 96,
+    "slug": "saanjh-plum-formal-three-piece-96",
+    "name": "Saanjh Plum Formal Three-Piece",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "formal-three-piece",
+    "gender": "men",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "black-tie",
+      "gala"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 5619,
+    "daily_rate": 5619,
+    "security_deposit": 11238,
+    "rating": "4.6",
+    "description": "Plum formal three-piece in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for formal and black tie.",
+    "image": "https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 97,
+    "slug": "aarohi-cobalt-blue-sherwani-97",
+    "name": "Aarohi Cobalt Sherwani",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "sherwani",
+    "gender": "men",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "sangeet",
+      "festive"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 6109,
+    "daily_rate": 6109,
+    "security_deposit": 12218,
+    "rating": "4.9",
+    "description": "Cobalt sherwani in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and sangeet.",
+    "image": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 98,
+    "slug": "shahi-plum-bandhgala-98",
+    "name": "Shahi Plum Bandhgala",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "bandhgala",
+    "gender": "men",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "reception",
+      "festive"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 6599,
+    "daily_rate": 6599,
+    "security_deposit": 13198,
+    "rating": "4.8",
+    "description": "Plum bandhgala in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for wedding guest and reception.",
+    "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 99,
+    "slug": "gul-cobalt-blue-tuxedo-99",
+    "name": "Gul Cobalt Tuxedo",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "tuxedo",
+    "gender": "men",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 7089,
+    "daily_rate": 7089,
+    "security_deposit": 14178,
+    "rating": "4.7",
+    "description": "Cobalt tuxedo in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1593032465175-481ac7f401a0?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 100,
+    "slug": "aks-plum-tailored-suit-100",
+    "name": "Aks Plum Tailored Suit",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "tailored-suit",
+    "gender": "men",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "black-tie",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 7579,
+    "daily_rate": 7579,
+    "security_deposit": 15158,
+    "rating": "4.6",
+    "description": "Plum tailored suit in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for formal and black tie.",
+    "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 101,
+    "slug": "noor-cobalt-blue-kurta-set-101",
+    "name": "Noor Cobalt Kurta Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "kurta-set",
+    "gender": "men",
+    "occasion": "Festive",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 8069,
+    "daily_rate": 8069,
+    "security_deposit": 16138,
+    "rating": "4.9",
+    "description": "Cobalt kurta set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for festive and puja.",
+    "image": "https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 102,
+    "slug": "aabha-plum-structured-blazer-102",
+    "name": "Aabha Plum Structured Blazer",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "structured-blazer",
+    "gender": "men",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "work-event"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 2459,
+    "daily_rate": 2459,
+    "security_deposit": 4918,
+    "rating": "4.8",
+    "description": "Plum structured blazer in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for formal and cocktail.",
+    "image": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 103,
+    "slug": "mehr-cobalt-blue-resort-co-ord-103",
+    "name": "Mehr Cobalt Resort Co-ord",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "resort-co-ord",
+    "gender": "men",
+    "occasion": "Resort",
+    "occasions": [
+      "resort",
+      "holiday",
+      "day-event"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 2949,
+    "daily_rate": 2949,
+    "security_deposit": 5898,
+    "rating": "4.7",
+    "description": "Cobalt resort co-ord in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for resort and holiday.",
+    "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 104,
+    "slug": "zar-plum-velvet-dinner-jacket-104",
+    "name": "Zar Plum Velvet Dinner Jacket",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "velvet-dinner-jacket",
+    "gender": "men",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 3439,
+    "daily_rate": 3439,
+    "security_deposit": 6878,
+    "rating": "4.6",
+    "description": "Plum velvet dinner jacket in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1593032465175-481ac7f401a0?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 105,
+    "slug": "sunehri-cobalt-blue-nehru-jacket-set-105",
+    "name": "Sunehri Cobalt Nehru Jacket Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "nehru-jacket-set",
+    "gender": "men",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "family-celebration"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 3929,
+    "daily_rate": 3929,
+    "security_deposit": 7858,
+    "rating": "4.9",
+    "description": "Cobalt nehru jacket set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and festive.",
+    "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 106,
+    "slug": "nazaakat-plum-formal-three-piece-106",
+    "name": "Nazaakat Plum Formal Three-Piece",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "formal-three-piece",
+    "gender": "men",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "black-tie",
+      "gala"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 4419,
+    "daily_rate": 4419,
+    "security_deposit": 8838,
+    "rating": "4.8",
+    "description": "Plum formal three-piece in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for formal and black tie.",
+    "image": "https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 107,
+    "slug": "riwaayat-cobalt-blue-sherwani-107",
+    "name": "Riwaayat Cobalt Sherwani",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "sherwani",
+    "gender": "men",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "sangeet",
+      "festive"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 4909,
+    "daily_rate": 4909,
+    "security_deposit": 9818,
+    "rating": "4.7",
+    "description": "Cobalt sherwani in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and sangeet.",
+    "image": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 108,
+    "slug": "saanjh-plum-bandhgala-108",
+    "name": "Saanjh Plum Bandhgala",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "bandhgala",
+    "gender": "men",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "reception",
+      "festive"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 5399,
+    "daily_rate": 5399,
+    "security_deposit": 10798,
+    "rating": "4.6",
+    "description": "Plum bandhgala in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for wedding guest and reception.",
+    "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 109,
+    "slug": "aarohi-cobalt-blue-tuxedo-109",
+    "name": "Aarohi Cobalt Tuxedo",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "tuxedo",
+    "gender": "men",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 5889,
+    "daily_rate": 5889,
+    "security_deposit": 11778,
+    "rating": "4.9",
+    "description": "Cobalt tuxedo in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1593032465175-481ac7f401a0?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 110,
+    "slug": "shahi-plum-tailored-suit-110",
+    "name": "Shahi Plum Tailored Suit",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "tailored-suit",
+    "gender": "men",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "black-tie",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 6379,
+    "daily_rate": 6379,
+    "security_deposit": 12758,
+    "rating": "4.8",
+    "description": "Plum tailored suit in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for formal and black tie.",
+    "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 111,
+    "slug": "gul-cobalt-blue-kurta-set-111",
+    "name": "Gul Cobalt Kurta Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "kurta-set",
+    "gender": "men",
+    "occasion": "Festive",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 6869,
+    "daily_rate": 6869,
+    "security_deposit": 13738,
+    "rating": "4.7",
+    "description": "Cobalt kurta set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for festive and puja.",
+    "image": "https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 112,
+    "slug": "aks-plum-structured-blazer-112",
+    "name": "Aks Plum Structured Blazer",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "structured-blazer",
+    "gender": "men",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "work-event"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 7359,
+    "daily_rate": 7359,
+    "security_deposit": 14718,
+    "rating": "4.6",
+    "description": "Plum structured blazer in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for formal and cocktail.",
+    "image": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 113,
+    "slug": "noor-cobalt-blue-resort-co-ord-113",
+    "name": "Noor Cobalt Resort Co-ord",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "resort-co-ord",
+    "gender": "men",
+    "occasion": "Resort",
+    "occasions": [
+      "resort",
+      "holiday",
+      "day-event"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 7849,
+    "daily_rate": 7849,
+    "security_deposit": 15698,
+    "rating": "4.9",
+    "description": "Cobalt resort co-ord in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for resort and holiday.",
+    "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 114,
+    "slug": "aabha-plum-velvet-dinner-jacket-114",
+    "name": "Aabha Plum Velvet Dinner Jacket",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "velvet-dinner-jacket",
+    "gender": "men",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 8339,
+    "daily_rate": 8339,
+    "security_deposit": 16678,
+    "rating": "4.8",
+    "description": "Plum velvet dinner jacket in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1593032465175-481ac7f401a0?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 115,
+    "slug": "mehr-cobalt-blue-nehru-jacket-set-115",
+    "name": "Mehr Cobalt Nehru Jacket Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "nehru-jacket-set",
+    "gender": "men",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "family-celebration"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 2729,
+    "daily_rate": 2729,
+    "security_deposit": 5458,
+    "rating": "4.7",
+    "description": "Cobalt nehru jacket set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and festive.",
+    "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 116,
+    "slug": "zar-plum-formal-three-piece-116",
+    "name": "Zar Plum Formal Three-Piece",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "formal-three-piece",
+    "gender": "men",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "black-tie",
+      "gala"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 3219,
+    "daily_rate": 3219,
+    "security_deposit": 6438,
+    "rating": "4.6",
+    "description": "Plum formal three-piece in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for formal and black tie.",
+    "image": "https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 117,
+    "slug": "sunehri-cobalt-blue-sherwani-117",
+    "name": "Sunehri Cobalt Sherwani",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "sherwani",
+    "gender": "men",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "sangeet",
+      "festive"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 3709,
+    "daily_rate": 3709,
+    "security_deposit": 7418,
+    "rating": "4.9",
+    "description": "Cobalt sherwani in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and sangeet.",
+    "image": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 118,
+    "slug": "nazaakat-plum-bandhgala-118",
+    "name": "Nazaakat Plum Bandhgala",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "bandhgala",
+    "gender": "men",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "reception",
+      "festive"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 4199,
+    "daily_rate": 4199,
+    "security_deposit": 8398,
+    "rating": "4.8",
+    "description": "Plum bandhgala in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for wedding guest and reception.",
+    "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 119,
+    "slug": "riwaayat-cobalt-blue-tuxedo-119",
+    "name": "Riwaayat Cobalt Tuxedo",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "tuxedo",
+    "gender": "men",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 4689,
+    "daily_rate": 4689,
+    "security_deposit": 9378,
+    "rating": "4.7",
+    "description": "Cobalt tuxedo in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1593032465175-481ac7f401a0?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 120,
+    "slug": "saanjh-plum-tailored-suit-120",
+    "name": "Saanjh Plum Tailored Suit",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "tailored-suit",
+    "gender": "men",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "black-tie",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 5179,
+    "daily_rate": 5179,
+    "security_deposit": 10358,
+    "rating": "4.6",
+    "description": "Plum tailored suit in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for formal and black tie.",
+    "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 121,
+    "slug": "aarohi-cobalt-blue-kurta-set-121",
+    "name": "Aarohi Cobalt Kurta Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "kurta-set",
+    "gender": "men",
+    "occasion": "Festive",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 5669,
+    "daily_rate": 5669,
+    "security_deposit": 11338,
+    "rating": "4.9",
+    "description": "Cobalt kurta set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for festive and puja.",
+    "image": "https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 122,
+    "slug": "shahi-plum-structured-blazer-122",
+    "name": "Shahi Plum Structured Blazer",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "structured-blazer",
+    "gender": "men",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "work-event"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 6159,
+    "daily_rate": 6159,
+    "security_deposit": 12318,
+    "rating": "4.8",
+    "description": "Plum structured blazer in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for formal and cocktail.",
+    "image": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 123,
+    "slug": "gul-cobalt-blue-resort-co-ord-123",
+    "name": "Gul Cobalt Resort Co-ord",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "resort-co-ord",
+    "gender": "men",
+    "occasion": "Resort",
+    "occasions": [
+      "resort",
+      "holiday",
+      "day-event"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 6649,
+    "daily_rate": 6649,
+    "security_deposit": 13298,
+    "rating": "4.7",
+    "description": "Cobalt resort co-ord in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for resort and holiday.",
+    "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 124,
+    "slug": "aks-plum-velvet-dinner-jacket-124",
+    "name": "Aks Plum Velvet Dinner Jacket",
+    "brand": "Maison Arjun",
+    "designer_house": "Maison Arjun",
+    "category": "velvet-dinner-jacket",
+    "gender": "men",
+    "occasion": "Black Tie",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "vibe_tags": [
+      "royal-heritage",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 7139,
+    "daily_rate": 7139,
+    "security_deposit": 14278,
+    "rating": "4.6",
+    "description": "Plum velvet dinner jacket in matka silk, finished with considered detailing by Maison Arjun. A polished rental look for black tie and gala.",
+    "image": "https://images.unsplash.com/photo-1593032465175-481ac7f401a0?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 125,
+    "slug": "noor-cobalt-blue-nehru-jacket-set-125",
+    "name": "Noor Cobalt Nehru Jacket Set",
+    "brand": "Ruhani Atelier",
+    "designer_house": "Ruhani Atelier",
+    "category": "nehru-jacket-set",
+    "gender": "men",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "family-celebration"
+    ],
+    "vibe_tags": [
+      "avant-garde",
+      "occasionwear",
+      "designer-rental"
+    ],
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "sizes": [
+      "38R",
+      "40R",
+      "42R",
+      "44R"
+    ],
+    "pricePerDay": 7629,
+    "daily_rate": 7629,
+    "security_deposit": 15258,
+    "rating": "4.9",
+    "description": "Cobalt nehru jacket set in chanderi silk, finished with considered detailing by Ruhani Atelier. A polished rental look for wedding guest and festive.",
+    "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 126,
+    "slug": "noor-champagne-oversized-blazer-126",
+    "name": "Noor Champagne Oversized Blazer",
+    "brand": "House of Serein",
+    "designer_house": "House of Serein",
+    "category": "oversized-blazer",
+    "gender": "unisex",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "work-event"
+    ],
+    "vibe_tags": [
+      "gala-ready",
+      "occasionwear",
+      "gender-fluid"
+    ],
+    "color": "Champagne",
+    "color_palette": "champagne",
+    "fabric": "Tulle and Sequin",
+    "sizes": [
+      "XS-S",
+      "M-L",
+      "XL"
+    ],
+    "pricePerDay": 5742,
+    "daily_rate": 5742,
+    "security_deposit": 11484,
+    "rating": "4.8",
+    "description": "Champagne oversized blazer in tulle and sequin, finished with considered detailing by House of Serein. A polished rental look for formal and cocktail.",
+    "image": "https://images.unsplash.com/photo-1548624149-fdb1c135b9c5?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 127,
+    "slug": "aabha-ivory-gold-structured-trench-coat-127",
+    "name": "Aabha Ivory Structured Trench Coat",
+    "brand": "Nila House",
+    "designer_house": "Nila House",
+    "category": "structured-trench-coat",
+    "gender": "unisex",
+    "occasion": "Resort",
+    "occasions": [
+      "resort",
+      "travel",
+      "day-event"
+    ],
+    "vibe_tags": [
+      "old-money",
+      "occasionwear",
+      "gender-fluid"
+    ],
+    "color": "Ivory",
+    "color_palette": "ivory-gold",
+    "fabric": "Raw Silk",
+    "sizes": [
+      "XS-S",
+      "M-L",
+      "XL"
+    ],
+    "pricePerDay": 6232,
+    "daily_rate": 6232,
+    "security_deposit": 12464,
+    "rating": "4.7",
+    "description": "Ivory structured trench coat in raw silk, finished with considered detailing by Nila House. A polished rental look for resort and travel.",
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 128,
+    "slug": "mehr-champagne-bandhgala-128",
+    "name": "Mehr Champagne Bandhgala",
+    "brand": "House of Serein",
+    "designer_house": "House of Serein",
+    "category": "bandhgala",
+    "gender": "unisex",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "gala"
+    ],
+    "vibe_tags": [
+      "gala-ready",
+      "occasionwear",
+      "gender-fluid"
+    ],
+    "color": "Champagne",
+    "color_palette": "champagne",
+    "fabric": "Tulle and Sequin",
+    "sizes": [
+      "XS-S",
+      "M-L",
+      "XL"
+    ],
+    "pricePerDay": 6722,
+    "daily_rate": 6722,
+    "security_deposit": 13444,
+    "rating": "4.6",
+    "description": "Champagne bandhgala in tulle and sequin, finished with considered detailing by House of Serein. A polished rental look for wedding guest and festive.",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 129,
+    "slug": "zar-ivory-gold-luxury-knit-set-129",
+    "name": "Zar Ivory Luxury Knit Set",
+    "brand": "Nila House",
+    "designer_house": "Nila House",
+    "category": "luxury-knit-set",
+    "gender": "unisex",
+    "occasion": "Travel",
+    "occasions": [
+      "travel",
+      "resort",
+      "day-event"
+    ],
+    "vibe_tags": [
+      "old-money",
+      "occasionwear",
+      "gender-fluid"
+    ],
+    "color": "Ivory",
+    "color_palette": "ivory-gold",
+    "fabric": "Raw Silk",
+    "sizes": [
+      "XS-S",
+      "M-L",
+      "XL"
+    ],
+    "pricePerDay": 7212,
+    "daily_rate": 7212,
+    "security_deposit": 14424,
+    "rating": "4.9",
+    "description": "Ivory luxury knit set in raw silk, finished with considered detailing by Nila House. A polished rental look for travel and resort.",
+    "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 130,
+    "slug": "sunehri-champagne-resort-co-ord-130",
+    "name": "Sunehri Champagne Resort Co-ord",
+    "brand": "House of Serein",
+    "designer_house": "House of Serein",
+    "category": "resort-co-ord",
+    "gender": "unisex",
+    "occasion": "Resort",
+    "occasions": [
+      "resort",
+      "holiday",
+      "cocktail"
+    ],
+    "vibe_tags": [
+      "gala-ready",
+      "occasionwear",
+      "gender-fluid"
+    ],
+    "color": "Champagne",
+    "color_palette": "champagne",
+    "fabric": "Tulle and Sequin",
+    "sizes": [
+      "XS-S",
+      "M-L",
+      "XL"
+    ],
+    "pricePerDay": 7702,
+    "daily_rate": 7702,
+    "security_deposit": 15404,
+    "rating": "4.8",
+    "description": "Champagne resort co-ord in tulle and sequin, finished with considered detailing by House of Serein. A polished rental look for resort and holiday.",
+    "image": "https://images.unsplash.com/photo-1548624149-fdb1c135b9c5?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 131,
+    "slug": "nazaakat-ivory-gold-oversized-blazer-131",
+    "name": "Nazaakat Ivory Oversized Blazer",
+    "brand": "Nila House",
+    "designer_house": "Nila House",
+    "category": "oversized-blazer",
+    "gender": "unisex",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "work-event"
+    ],
+    "vibe_tags": [
+      "old-money",
+      "occasionwear",
+      "gender-fluid"
+    ],
+    "color": "Ivory",
+    "color_palette": "ivory-gold",
+    "fabric": "Raw Silk",
+    "sizes": [
+      "XS-S",
+      "M-L",
+      "XL"
+    ],
+    "pricePerDay": 8192,
+    "daily_rate": 8192,
+    "security_deposit": 16384,
+    "rating": "4.7",
+    "description": "Ivory oversized blazer in raw silk, finished with considered detailing by Nila House. A polished rental look for formal and cocktail.",
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 132,
+    "slug": "riwaayat-champagne-structured-trench-coat-132",
+    "name": "Riwaayat Champagne Structured Trench Coat",
+    "brand": "House of Serein",
+    "designer_house": "House of Serein",
+    "category": "structured-trench-coat",
+    "gender": "unisex",
+    "occasion": "Resort",
+    "occasions": [
+      "resort",
+      "travel",
+      "day-event"
+    ],
+    "vibe_tags": [
+      "gala-ready",
+      "occasionwear",
+      "gender-fluid"
+    ],
+    "color": "Champagne",
+    "color_palette": "champagne",
+    "fabric": "Tulle and Sequin",
+    "sizes": [
+      "XS-S",
+      "M-L",
+      "XL"
+    ],
+    "pricePerDay": 2582,
+    "daily_rate": 2582,
+    "security_deposit": 5164,
+    "rating": "4.6",
+    "description": "Champagne structured trench coat in tulle and sequin, finished with considered detailing by House of Serein. A polished rental look for resort and travel.",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 133,
+    "slug": "saanjh-ivory-gold-bandhgala-133",
+    "name": "Saanjh Ivory Bandhgala",
+    "brand": "Nila House",
+    "designer_house": "Nila House",
+    "category": "bandhgala",
+    "gender": "unisex",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "gala"
+    ],
+    "vibe_tags": [
+      "old-money",
+      "occasionwear",
+      "gender-fluid"
+    ],
+    "color": "Ivory",
+    "color_palette": "ivory-gold",
+    "fabric": "Raw Silk",
+    "sizes": [
+      "XS-S",
+      "M-L",
+      "XL"
+    ],
+    "pricePerDay": 3072,
+    "daily_rate": 3072,
+    "security_deposit": 6144,
+    "rating": "4.9",
+    "description": "Ivory bandhgala in raw silk, finished with considered detailing by Nila House. A polished rental look for wedding guest and festive.",
+    "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 134,
+    "slug": "aarohi-champagne-luxury-knit-set-134",
+    "name": "Aarohi Champagne Luxury Knit Set",
+    "brand": "House of Serein",
+    "designer_house": "House of Serein",
+    "category": "luxury-knit-set",
+    "gender": "unisex",
+    "occasion": "Travel",
+    "occasions": [
+      "travel",
+      "resort",
+      "day-event"
+    ],
+    "vibe_tags": [
+      "gala-ready",
+      "occasionwear",
+      "gender-fluid"
+    ],
+    "color": "Champagne",
+    "color_palette": "champagne",
+    "fabric": "Tulle and Sequin",
+    "sizes": [
+      "XS-S",
+      "M-L",
+      "XL"
+    ],
+    "pricePerDay": 3562,
+    "daily_rate": 3562,
+    "security_deposit": 7124,
+    "rating": "4.8",
+    "description": "Champagne luxury knit set in tulle and sequin, finished with considered detailing by House of Serein. A polished rental look for travel and resort.",
+    "image": "https://images.unsplash.com/photo-1548624149-fdb1c135b9c5?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 135,
+    "slug": "shahi-ivory-gold-resort-co-ord-135",
+    "name": "Shahi Ivory Resort Co-ord",
+    "brand": "Nila House",
+    "designer_house": "Nila House",
+    "category": "resort-co-ord",
+    "gender": "unisex",
+    "occasion": "Resort",
+    "occasions": [
+      "resort",
+      "holiday",
+      "cocktail"
+    ],
+    "vibe_tags": [
+      "old-money",
+      "occasionwear",
+      "gender-fluid"
+    ],
+    "color": "Ivory",
+    "color_palette": "ivory-gold",
+    "fabric": "Raw Silk",
+    "sizes": [
+      "XS-S",
+      "M-L",
+      "XL"
+    ],
+    "pricePerDay": 4052,
+    "daily_rate": 4052,
+    "security_deposit": 8104,
+    "rating": "4.7",
+    "description": "Ivory resort co-ord in raw silk, finished with considered detailing by Nila House. A polished rental look for resort and holiday.",
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 136,
+    "slug": "gul-champagne-oversized-blazer-136",
+    "name": "Gul Champagne Oversized Blazer",
+    "brand": "House of Serein",
+    "designer_house": "House of Serein",
+    "category": "oversized-blazer",
+    "gender": "unisex",
+    "occasion": "Formal",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "work-event"
+    ],
+    "vibe_tags": [
+      "gala-ready",
+      "occasionwear",
+      "gender-fluid"
+    ],
+    "color": "Champagne",
+    "color_palette": "champagne",
+    "fabric": "Tulle and Sequin",
+    "sizes": [
+      "XS-S",
+      "M-L",
+      "XL"
+    ],
+    "pricePerDay": 4542,
+    "daily_rate": 4542,
+    "security_deposit": 9084,
+    "rating": "4.6",
+    "description": "Champagne oversized blazer in tulle and sequin, finished with considered detailing by House of Serein. A polished rental look for formal and cocktail.",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 137,
+    "slug": "aks-ivory-gold-structured-trench-coat-137",
+    "name": "Aks Ivory Structured Trench Coat",
+    "brand": "Nila House",
+    "designer_house": "Nila House",
+    "category": "structured-trench-coat",
+    "gender": "unisex",
+    "occasion": "Resort",
+    "occasions": [
+      "resort",
+      "travel",
+      "day-event"
+    ],
+    "vibe_tags": [
+      "old-money",
+      "occasionwear",
+      "gender-fluid"
+    ],
+    "color": "Ivory",
+    "color_palette": "ivory-gold",
+    "fabric": "Raw Silk",
+    "sizes": [
+      "XS-S",
+      "M-L",
+      "XL"
+    ],
+    "pricePerDay": 5032,
+    "daily_rate": 5032,
+    "security_deposit": 10064,
+    "rating": "4.9",
+    "description": "Ivory structured trench coat in raw silk, finished with considered detailing by Nila House. A polished rental look for resort and travel.",
+    "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 138,
+    "slug": "noor-champagne-bandhgala-138",
+    "name": "Noor Champagne Bandhgala",
+    "brand": "House of Serein",
+    "designer_house": "House of Serein",
+    "category": "bandhgala",
+    "gender": "unisex",
+    "occasion": "Wedding Guest",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "gala"
+    ],
+    "vibe_tags": [
+      "gala-ready",
+      "occasionwear",
+      "gender-fluid"
+    ],
+    "color": "Champagne",
+    "color_palette": "champagne",
+    "fabric": "Tulle and Sequin",
+    "sizes": [
+      "XS-S",
+      "M-L",
+      "XL"
+    ],
+    "pricePerDay": 5522,
+    "daily_rate": 5522,
+    "security_deposit": 11044,
+    "rating": "4.8",
+    "description": "Champagne bandhgala in tulle and sequin, finished with considered detailing by House of Serein. A polished rental look for wedding guest and festive.",
+    "image": "https://images.unsplash.com/photo-1548624149-fdb1c135b9c5?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 139,
+    "slug": "aabha-ivory-gold-luxury-knit-set-139",
+    "name": "Aabha Ivory Luxury Knit Set",
+    "brand": "Nila House",
+    "designer_house": "Nila House",
+    "category": "luxury-knit-set",
+    "gender": "unisex",
+    "occasion": "Travel",
+    "occasions": [
+      "travel",
+      "resort",
+      "day-event"
+    ],
+    "vibe_tags": [
+      "old-money",
+      "occasionwear",
+      "gender-fluid"
+    ],
+    "color": "Ivory",
+    "color_palette": "ivory-gold",
+    "fabric": "Raw Silk",
+    "sizes": [
+      "XS-S",
+      "M-L",
+      "XL"
+    ],
+    "pricePerDay": 6012,
+    "daily_rate": 6012,
+    "security_deposit": 12024,
+    "rating": "4.7",
+    "description": "Ivory luxury knit set in raw silk, finished with considered detailing by Nila House. A polished rental look for travel and resort.",
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  },
+  {
+    "id": 140,
+    "slug": "mehr-champagne-resort-co-ord-140",
+    "name": "Mehr Champagne Resort Co-ord",
+    "brand": "House of Serein",
+    "designer_house": "House of Serein",
+    "category": "resort-co-ord",
+    "gender": "unisex",
+    "occasion": "Resort",
+    "occasions": [
+      "resort",
+      "holiday",
+      "cocktail"
+    ],
+    "vibe_tags": [
+      "gala-ready",
+      "occasionwear",
+      "gender-fluid"
+    ],
+    "color": "Champagne",
+    "color_palette": "champagne",
+    "fabric": "Tulle and Sequin",
+    "sizes": [
+      "XS-S",
+      "M-L",
+      "XL"
+    ],
+    "pricePerDay": 6502,
+    "daily_rate": 6502,
+    "security_deposit": 13004,
+    "rating": "4.6",
+    "description": "Champagne resort co-ord in tulle and sequin, finished with considered detailing by House of Serein. A polished rental look for resort and holiday.",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+    "featured": false
+  }
+]

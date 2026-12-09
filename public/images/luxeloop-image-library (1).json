@@ -1,0 +1,2749 @@
+[
+  {
+    "slug": "blush-pearl-anarkali",
+    "file": "/luxeloop-outfits/blush-pearl-anarkali.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Anarkali Set",
+    "color": "Blush",
+    "color_palette": "pearl-silver",
+    "fabric": "Pearl / Georgette",
+    "mood": "soft-glam",
+    "occasions": [
+      "wedding-guest",
+      "mehendi",
+      "festive"
+    ],
+    "notes": "Use for catalog entries matching Anarkali Set index 2 women"
+  },
+  {
+    "slug": "saffron-banarasi-sari",
+    "file": "/luxeloop-outfits/saffron-banarasi-sari.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Silk Sari",
+    "color": "Saffron",
+    "color_palette": "saffron",
+    "fabric": "Handloom Cotton Silk",
+    "mood": "festive",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "family-celebration"
+    ],
+    "notes": "Use for catalog entries matching Silk Sari index 1 women"
+  },
+  {
+    "slug": "ivory-gold-sherwani",
+    "file": "/luxeloop-outfits/ivory-gold-sherwani.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Sherwani",
+    "color": "Ivory",
+    "color_palette": "ivory-gold",
+    "fabric": "Raw Silk",
+    "mood": "old-money",
+    "occasions": [
+      "wedding-guest",
+      "sangeet",
+      "festive"
+    ],
+    "notes": "Use for catalog entries matching Sherwani index 0 men"
+  },
+  {
+    "slug": "champagne-column-gown",
+    "file": "/luxeloop-outfits/champagne-column-gown.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Gown",
+    "color": "Champagne",
+    "color_palette": "champagne",
+    "fabric": "Satin",
+    "mood": "gala-ready",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "notes": "Use for catalog entries matching Gown index 3 women"
+  },
+  {
+    "slug": "sapphire-velvet-bandhgala",
+    "file": "/luxeloop-outfits/sapphire-velvet-bandhgala.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Bandhgala",
+    "color": "Sapphire",
+    "color_palette": "cobalt-blue",
+    "fabric": "Velvet",
+    "mood": "avant-garde",
+    "occasions": [
+      "wedding-guest",
+      "reception",
+      "festive"
+    ],
+    "notes": "Use for catalog entries matching Bandhgala index 1 men"
+  },
+  {
+    "slug": "rose-gold-organza-sari",
+    "file": "/luxeloop-outfits/rose-gold-organza-sari.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Silk Sari",
+    "color": "Rose Gold",
+    "color_palette": "rose-gold",
+    "fabric": "Satin Organza",
+    "mood": "romantic",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "day-wedding"
+    ],
+    "notes": "Use for catalog entries matching Silk Sari index 1 women (rose-gold palette)"
+  },
+  {
+    "slug": "onyx-silk-kurta",
+    "file": "/luxeloop-outfits/onyx-silk-kurta.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Kurta Set",
+    "color": "Midnight Black",
+    "color_palette": "midnight-black",
+    "fabric": "Silk",
+    "mood": "minimalist",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "notes": "Use for catalog entries matching Kurta Set index 4 men"
+  },
+  {
+    "slug": "lavender-tulle-gown",
+    "file": "/luxeloop-outfits/lavender-tulle-gown.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Cape Gown",
+    "color": "Lavender",
+    "color_palette": "champagne",
+    "fabric": "Tulle",
+    "mood": "soft-glam",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "red-carpet"
+    ],
+    "notes": "Use for catalog entries matching Cape Gown index 11 women"
+  },
+  {
+    "slug": "noor-ivory-kurta-set",
+    "file": "/luxeloop-outfits/noor-ivory-kurta-set.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Kurta Set",
+    "color": "Ivory",
+    "color_palette": "ivory-gold",
+    "fabric": "Raw Silk",
+    "mood": "old-money",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "notes": "Use for catalog entries matching Kurta Set index 6 women"
+  },
+  {
+    "slug": "emerald-velvet-bandhgala-men",
+    "file": "/luxeloop-outfits/emerald-velvet-bandhgala-men.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Bandhgala",
+    "color": "Emerald",
+    "color_palette": "emerald",
+    "fabric": "Silk Brocade",
+    "mood": "royal-heritage",
+    "occasions": [
+      "wedding-guest",
+      "reception",
+      "festive"
+    ],
+    "notes": "Use for catalog entries matching Bandhgala index 1 men (emerald palette)"
+  },
+  {
+    "slug": "burgundy-velvet-gown",
+    "file": "/luxeloop-outfits/burgundy-velvet-gown.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Gown",
+    "color": "Burgundy",
+    "color_palette": "burgundy",
+    "fabric": "Velvet",
+    "mood": "romantic",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "notes": "Use for catalog entries matching Gown index 3 women (burgundy palette)"
+  },
+  {
+    "slug": "midnight-wool-tailored-suit-men",
+    "file": "/luxeloop-outfits/midnight-wool-tailored-suit-men.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Formal Three-Piece",
+    "color": "Midnight Black",
+    "color_palette": "midnight-black",
+    "fabric": "Italian Wool",
+    "mood": "minimalist",
+    "occasions": [
+      "formal",
+      "black-tie",
+      "gala"
+    ],
+    "notes": "Use for catalog entries matching Formal Three-Piece index 9 men"
+  },
+  {
+    "slug": "rose-gold-satin-organza-sari",
+    "file": "/luxeloop-outfits/rose-gold-satin-organza-sari.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Silk Sari",
+    "color": "Rose Gold",
+    "color_palette": "rose-gold",
+    "fabric": "Satin Organza",
+    "mood": "romantic",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "day-wedding"
+    ],
+    "notes": "Use for catalog entries matching Silk Sari index 1 women (satin organza)"
+  },
+  {
+    "slug": "cobalt-chanderi-sari",
+    "file": "/luxeloop-outfits/cobalt-chanderi-sari.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Silk Sari",
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "mood": "avant-garde",
+    "occasions": [
+      "cocktail",
+      "reception",
+      "gala"
+    ],
+    "notes": "Use for catalog entries matching Silk Sari index 1 women (cobalt palette)"
+  },
+  {
+    "slug": "champagne-tulle-sequin-gown",
+    "file": "/luxeloop-outfits/champagne-tulle-sequin-gown.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Gown",
+    "color": "Champagne",
+    "color_palette": "champagne",
+    "fabric": "Tulle and Sequin",
+    "mood": "gala-ready",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "red-carpet"
+    ],
+    "notes": "Use for catalog entries matching Gown index 3 women (tulle+sequin)"
+  },
+  {
+    "slug": "sage-linen-silk-resort-coord",
+    "file": "/luxeloop-outfits/sage-linen-silk-resort-coord.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Resort Co-ord",
+    "color": "Sage",
+    "color_palette": "sage-green",
+    "fabric": "Linen Silk",
+    "mood": "minimalist",
+    "occasions": [
+      "resort",
+      "holiday",
+      "day-event"
+    ],
+    "notes": "Use for catalog entries matching Resort Co-ord index 7 women"
+  },
+  {
+    "slug": "ruby-crepe-satin-cocktail-dress",
+    "file": "/luxeloop-outfits/ruby-crepe-satin-cocktail-dress.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Cocktail Dress",
+    "color": "Ruby",
+    "color_palette": "ruby-red",
+    "fabric": "Crepe Satin",
+    "mood": "dramatic",
+    "occasions": [
+      "cocktail",
+      "birthday",
+      "engagement"
+    ],
+    "notes": "Use for catalog entries matching Cocktail Dress index 5 women"
+  },
+  {
+    "slug": "pearl-georgette-evening-maxi",
+    "file": "/luxeloop-outfits/pearl-georgette-evening-maxi.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Evening Maxi",
+    "color": "Pearl",
+    "color_palette": "pearl-silver",
+    "fabric": "Georgette",
+    "mood": "soft-glam",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "reception"
+    ],
+    "notes": "Use for catalog entries matching Evening Maxi index 9 women"
+  },
+  {
+    "slug": "saffron-handloom-kurta-set",
+    "file": "/luxeloop-outfits/saffron-handloom-kurta-set.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Kurta Set",
+    "color": "Saffron",
+    "color_palette": "saffron",
+    "fabric": "Handloom Cotton Silk",
+    "mood": "festive",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "notes": "Use for catalog entries matching Kurta Set index 6 women (saffron palette)"
+  },
+  {
+    "slug": "plum-matka-silk-sherwani",
+    "file": "/luxeloop-outfits/plum-matka-silk-sherwani.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Sherwani",
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "mood": "royal-heritage",
+    "occasions": [
+      "wedding-guest",
+      "sangeet",
+      "festive"
+    ],
+    "notes": "Use for catalog entries matching Sherwani index 0 men (plum palette)"
+  },
+  {
+    "slug": "nazaakat-midnight-black-lehenga-5",
+    "file": "/luxeloop-outfits/nazaakat-midnight-black-lehenga-5.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Lehenga",
+    "color": "Midnight Black",
+    "color_palette": "midnight-black",
+    "fabric": "Italian Wool",
+    "mood": "minimalist",
+    "occasions": [
+      "wedding-guest",
+      "sangeet",
+      "festive"
+    ],
+    "designer": "Ruhani Atelier",
+    "catalog_id": 5,
+    "name": "Nazaakat Midnight Black Lehenga",
+    "prompt": "Editorial luxury fashion lookbook photography, three-quarter portrait of an Indian woman wearing a midnight black italian wool lehenga with clean tailoring and subtle detailing, standing in sunlit heritage sandstone arches with warm golden hour light. Editorial magazine aesthetic, 85mm lens, shallow depth of field, warm muted color grading, photorealistic, 3:4 framing.",
+    "notes": "Generated from corrected prompt manifest; maps to catalog id 5"
+  },
+  {
+    "slug": "ayan-emerald-silk-sari-6",
+    "file": "/luxeloop-outfits/ayan-emerald-silk-sari-6.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Silk Sari",
+    "color": "Emerald",
+    "color_palette": "emerald",
+    "fabric": "Silk Brocade",
+    "mood": "royal-heritage",
+    "occasions": [
+      "wedding-guest",
+      "mehendi",
+      "festive"
+    ],
+    "designer": "Atelier 27",
+    "catalog_id": 6,
+    "name": "Ayan Emerald Silk Sari",
+    "prompt": "Editorial luxury fashion lookbook photography, three-quarter portrait of an Indian woman wearing an emerald silk brocade silk sari with clean tailoring and subtle detailing, standing in sunlit heritage sandstone arches with warm golden hour light. Editorial magazine aesthetic, 85mm lens, shallow depth of field, warm muted color grading, photorealistic, 3:4 framing.",
+    "notes": "Generated from corrected prompt manifest; maps to catalog id 6"
+  },
+  {
+    "slug": "nazaakat-plum-anarkali-set-7",
+    "file": "/luxeloop-outfits/nazaakat-plum-anarkali-set-7.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Anarkali Set",
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "mood": "royal-heritage",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "family-celebration"
+    ],
+    "designer": "Maison Arjun",
+    "catalog_id": 7,
+    "name": "Nazaakat Plum Anarkali Set",
+    "prompt": "Editorial luxury fashion lookbook photography, three-quarter portrait of an Indian woman wearing a plum matka silk anarkali set with clean tailoring and subtle detailing, standing in sunlit heritage sandstone arches with warm golden hour light. Editorial magazine aesthetic, 85mm lens, shallow depth of field, warm muted color grading, photorealistic, 3:4 framing.",
+    "notes": "Generated from corrected prompt manifest; maps to catalog id 7"
+  },
+  {
+    "slug": "ayan-pearl-silver-gown-8",
+    "file": "/luxeloop-outfits/ayan-pearl-silver-gown-8.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Gown",
+    "color": "Pearl",
+    "color_palette": "pearl-silver",
+    "fabric": "Georgette",
+    "mood": "soft-glam",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "designer": "Kaushik & Co.",
+    "catalog_id": 8,
+    "name": "Ayan Pearl Gown",
+    "prompt": "Editorial luxury fashion lookbook photography, three-quarter portrait of an Indian woman wearing a pearl georgette gown with clean tailoring and subtle detailing, standing in dimly lit luxury hotel lobby with marble columns and warm brass accents. Editorial magazine aesthetic, 85mm lens, shallow depth of field, warm muted color grading, photorealistic, 3:4 framing.",
+    "notes": "Generated from corrected prompt manifest; maps to catalog id 8"
+  },
+  {
+    "slug": "nazaakat-sage-green-sculpted-midi-dress-9",
+    "file": "/luxeloop-outfits/nazaakat-sage-green-sculpted-midi-dress-9.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Sculpted Midi Dress",
+    "color": "Sage",
+    "color_palette": "sage-green",
+    "fabric": "Linen Silk",
+    "mood": "minimalist",
+    "occasions": [
+      "cocktail",
+      "reception",
+      "gala"
+    ],
+    "designer": "Ruhani Atelier",
+    "catalog_id": 9,
+    "name": "Nazaakat Sage Sculpted Midi Dress",
+    "prompt": "Editorial luxury fashion lookbook photography, three-quarter portrait of an Indian woman wearing a sage linen silk sculpted midi dress with clean tailoring and subtle detailing, standing in moody modern lounge with warm architectural lighting. Editorial magazine aesthetic, 85mm lens, shallow depth of field, warm muted color grading, photorealistic, 3:4 framing.",
+    "notes": "Generated from corrected prompt manifest; maps to catalog id 9"
+  },
+  {
+    "slug": "ayan-cobalt-blue-cocktail-dress-10",
+    "file": "/luxeloop-outfits/ayan-cobalt-blue-cocktail-dress-10.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Cocktail Dress",
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "mood": "avant-garde",
+    "occasions": [
+      "cocktail",
+      "birthday",
+      "engagement"
+    ],
+    "designer": "Atelier 27",
+    "catalog_id": 10,
+    "name": "Ayan Cobalt Cocktail Dress",
+    "prompt": "Editorial luxury fashion lookbook photography, three-quarter portrait of an Indian woman wearing a cobalt chanderi silk cocktail dress with clean tailoring and subtle detailing, standing in moody modern lounge with warm architectural lighting. Editorial magazine aesthetic, 85mm lens, shallow depth of field, warm muted color grading, photorealistic, 3:4 framing.",
+    "notes": "Generated from corrected prompt manifest; maps to catalog id 10"
+  },
+  {
+    "slug": "nazaakat-midnight-black-kurta-set-11",
+    "file": "/luxeloop-outfits/nazaakat-midnight-black-kurta-set-11.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Kurta Set",
+    "color": "Midnight Black",
+    "color_palette": "midnight-black",
+    "fabric": "Italian Wool",
+    "mood": "minimalist",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "designer": "Maison Arjun",
+    "catalog_id": 11,
+    "name": "Nazaakat Midnight Black Kurta Set",
+    "prompt": "Editorial luxury fashion lookbook photography, three-quarter portrait of an Indian woman wearing a midnight black italian wool kurta set with clean tailoring and subtle detailing, standing in carved stone courtyard with soft afternoon light. Editorial magazine aesthetic, 85mm lens, shallow depth of field, warm muted color grading, photorealistic, 3:4 framing.",
+    "notes": "Generated from corrected prompt manifest; maps to catalog id 11"
+  },
+  {
+    "slug": "ayan-emerald-resort-co-ord-12",
+    "file": "/luxeloop-outfits/ayan-emerald-resort-co-ord-12.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Resort Co-ord",
+    "color": "Emerald",
+    "color_palette": "emerald",
+    "fabric": "Linen Silk",
+    "mood": "royal-heritage",
+    "occasions": [
+      "resort",
+      "holiday",
+      "day-event"
+    ],
+    "designer": "Kaushik & Co.",
+    "catalog_id": 12,
+    "name": "Ayan Emerald Resort Co-ord",
+    "prompt": "Editorial luxury fashion lookbook photography, three-quarter portrait of an Indian woman wearing an emerald linen silk resort co-ord with clean tailoring and subtle detailing, standing in minimalist limestone terrace with warm coastal sunlight. Editorial magazine aesthetic, 85mm lens, shallow depth of field, warm muted color grading, photorealistic, 3:4 framing.",
+    "notes": "Generated from corrected prompt manifest; maps to catalog id 12"
+  },
+  {
+    "slug": "nazaakat-midnight-black-sherwani-77",
+    "file": "/luxeloop-outfits/nazaakat-midnight-black-sherwani-77.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Sherwani",
+    "color": "Midnight Black",
+    "color_palette": "midnight-black",
+    "fabric": "Italian Wool",
+    "mood": "minimalist",
+    "occasions": [
+      "wedding-guest",
+      "sangeet",
+      "festive"
+    ],
+    "designer": "Ruhani Atelier",
+    "catalog_id": 77,
+    "name": "Nazaakat Midnight Black Sherwani",
+    "prompt": "Editorial luxury fashion lookbook photography, three-quarter portrait of an Indian man wearing a midnight black italian wool sherwani with clean tailoring and subtle detailing, standing in sunlit heritage sandstone arches with warm golden hour light. Editorial magazine aesthetic, 85mm lens, shallow depth of field, warm muted color grading, photorealistic, 3:4 framing.",
+    "notes": "Generated from corrected prompt manifest; maps to catalog id 77"
+  },
+  {
+    "slug": "ayan-emerald-bandhgala-78",
+    "file": "/luxeloop-outfits/ayan-emerald-bandhgala-78.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Bandhgala",
+    "color": "Emerald",
+    "color_palette": "emerald",
+    "fabric": "Silk Brocade",
+    "mood": "royal-heritage",
+    "occasions": [
+      "wedding-guest",
+      "reception",
+      "festive"
+    ],
+    "designer": "Atelier 27",
+    "catalog_id": 78,
+    "name": "Ayan Emerald Bandhgala",
+    "prompt": "Editorial luxury fashion lookbook photography, three-quarter portrait of an Indian man wearing an emerald silk brocade bandhgala with clean tailoring and subtle detailing, standing in sunlit heritage sandstone arches with warm golden hour light. Editorial magazine aesthetic, 85mm lens, shallow depth of field, warm muted color grading, photorealistic, 3:4 framing.",
+    "notes": "Generated from corrected prompt manifest; maps to catalog id 78"
+  },
+  {
+    "slug": "nazaakat-plum-tuxedo-79",
+    "file": "/luxeloop-outfits/nazaakat-plum-tuxedo-79.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Tuxedo",
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Italian Wool",
+    "mood": "royal-heritage",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "designer": "Maison Arjun",
+    "catalog_id": 79,
+    "name": "Nazaakat Plum Tuxedo",
+    "prompt": "Editorial luxury fashion lookbook photography, three-quarter portrait of an Indian man wearing a plum italian wool tuxedo with clean tailoring and subtle detailing, standing in dimly lit luxury hotel lobby with marble columns and warm brass accents. Editorial magazine aesthetic, 85mm lens, shallow depth of field, warm muted color grading, photorealistic, 3:4 framing.",
+    "notes": "Generated from corrected prompt manifest; maps to catalog id 79"
+  },
+  {
+    "slug": "ayan-pearl-silver-tailored-suit-80",
+    "file": "/luxeloop-outfits/ayan-pearl-silver-tailored-suit-80.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Tailored Suit",
+    "color": "Pearl",
+    "color_palette": "pearl-silver",
+    "fabric": "Georgette",
+    "mood": "soft-glam",
+    "occasions": [
+      "formal",
+      "black-tie",
+      "reception"
+    ],
+    "designer": "Kaushik & Co.",
+    "catalog_id": 80,
+    "name": "Ayan Pearl Tailored Suit",
+    "prompt": "Editorial luxury fashion lookbook photography, three-quarter portrait of an Indian man wearing a pearl georgette tailored suit with clean tailoring and subtle detailing, standing in quiet minimalist art gallery with soft directional natural light. Editorial magazine aesthetic, 85mm lens, shallow depth of field, warm muted color grading, photorealistic, 3:4 framing.",
+    "notes": "Generated from corrected prompt manifest; maps to catalog id 80"
+  },
+  {
+    "slug": "nazaakat-sage-green-kurta-set-81",
+    "file": "/luxeloop-outfits/nazaakat-sage-green-kurta-set-81.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Kurta Set",
+    "color": "Sage",
+    "color_palette": "sage-green",
+    "fabric": "Linen Silk",
+    "mood": "minimalist",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "designer": "Ruhani Atelier",
+    "catalog_id": 81,
+    "name": "Nazaakat Sage Kurta Set",
+    "prompt": "Editorial luxury fashion lookbook photography, three-quarter portrait of an Indian man wearing a sage linen silk kurta set with clean tailoring and subtle detailing, standing in carved stone courtyard with soft afternoon light. Editorial magazine aesthetic, 85mm lens, shallow depth of field, warm muted color grading, photorealistic, 3:4 framing.",
+    "notes": "Generated from corrected prompt manifest; maps to catalog id 81"
+  },
+  {
+    "slug": "riwaayat-champagne-oversized-blazer-126",
+    "file": "/luxeloop-outfits/riwaayat-champagne-oversized-blazer-126.png",
+    "size": "864x1152",
+    "gender": "unisex",
+    "garment": "Oversized Blazer",
+    "color": "Champagne",
+    "color_palette": "champagne",
+    "fabric": "Italian Wool",
+    "mood": "gala-ready",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "work-event"
+    ],
+    "designer": "House of Serein",
+    "catalog_id": 126,
+    "name": "Riwaayat Champagne Oversized Blazer",
+    "prompt": "Editorial luxury fashion lookbook photography, three-quarter portrait of an androgynous South Asian model wearing a champagne italian wool oversized blazer with clean tailoring and subtle detailing, standing in quiet minimalist art gallery with soft directional natural light. Editorial magazine aesthetic, 85mm lens, shallow depth of field, warm muted color grading, photorealistic, 3:4 framing.",
+    "notes": "Generated from corrected prompt manifest; maps to catalog id 126"
+  },
+  {
+    "slug": "mirza-rose-gold-structured-trench-coat-127",
+    "file": "/luxeloop-outfits/mirza-rose-gold-structured-trench-coat-127.png",
+    "size": "864x1152",
+    "gender": "unisex",
+    "garment": "Structured Trench Coat",
+    "color": "Rose Gold",
+    "color_palette": "rose-gold",
+    "fabric": "Linen Silk",
+    "mood": "romantic",
+    "occasions": [
+      "resort",
+      "travel",
+      "day-event"
+    ],
+    "designer": "Vespera Couture",
+    "catalog_id": 127,
+    "name": "Mirza Rose Gold Structured Trench Coat",
+    "prompt": "Editorial luxury fashion lookbook photography, three-quarter portrait of an androgynous South Asian model wearing a rose gold linen silk structured trench coat with clean tailoring and subtle detailing, standing in minimalist limestone terrace with warm coastal sunlight. Editorial magazine aesthetic, 85mm lens, shallow depth of field, warm muted color grading, photorealistic, 3:4 framing.",
+    "notes": "Generated from corrected prompt manifest; maps to catalog id 127"
+  },
+  {
+    "slug": "aabha-saffron-kurta-set-5",
+    "file": "/luxeloop-variety-demo/aabha-saffron-kurta-set-5.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Kurta Set",
+    "designer": "Vespera Couture",
+    "catalog_id": 5,
+    "color": "Saffron",
+    "color_palette": "saffron",
+    "fabric": "Handloom Cotton Silk",
+    "mood": "festive",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "red-carpet"
+    ],
+    "photo_recipe": {
+      "shot": "cinematic mid-shot with outfit detail still readable",
+      "pose": "hands in pockets, chin lifted, direct confident gaze",
+      "angle": "gentle Dutch tilt for editorial energy",
+      "lens": "85mm portrait",
+      "light": "soft directional window light",
+      "grade": "cool desaturated grade with warm skin tones",
+      "setting": "grand ballroom foyer under a sculptural chandelier"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, cinematic mid-shot with outfit detail still readable of an Indian woman wearing a saffron handloom cotton silk kurta set with clean tailoring and subtle detailing, hands in pockets, chin lifted, direct confident gaze, set in grand ballroom foyer under a sculptural chandelier. 85mm portrait lens, gentle Dutch tilt for editorial energy, soft directional window light, cool desaturated grade with warm skin tones, photorealistic, 3:4 framing.",
+    "set": "variety-demo"
+  },
+  {
+    "slug": "noor-emerald-silk-sari-6",
+    "file": "/luxeloop-variety-demo/noor-emerald-silk-sari-6.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Silk Sari",
+    "designer": "House of Serein",
+    "catalog_id": 6,
+    "color": "Emerald",
+    "color_palette": "emerald",
+    "fabric": "Silk Brocade",
+    "mood": "royal-heritage",
+    "occasions": [
+      "wedding-guest",
+      "mehendi",
+      "festive"
+    ],
+    "photo_recipe": {
+      "shot": "three-quarter portrait",
+      "pose": "seated on stone steps, elbows resting on knees",
+      "angle": "slight low angle for presence",
+      "lens": "35mm environmental",
+      "light": "moody chiaroscuro with deep shadows",
+      "grade": "high-contrast editorial grade",
+      "setting": "marble baradari pavilion with soft afternoon light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, three-quarter portrait of an Indian woman wearing an emerald silk brocade silk sari with clean tailoring and subtle detailing, seated on stone steps, elbows resting on knees, set in marble baradari pavilion with soft afternoon light. 35mm environmental lens, slight low angle for presence, moody chiaroscuro with deep shadows, high-contrast editorial grade, photorealistic, 3:4 framing.",
+    "set": "variety-demo"
+  },
+  {
+    "slug": "mehr-ivory-gold-cocktail-dress-7",
+    "file": "/luxeloop-variety-demo/mehr-ivory-gold-cocktail-dress-7.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Cocktail Dress",
+    "designer": "Ruhani Atelier",
+    "catalog_id": 7,
+    "color": "Ivory",
+    "color_palette": "ivory-gold",
+    "fabric": "Raw Silk",
+    "mood": "old-money",
+    "occasions": [
+      "wedding-guest",
+      "sangeet",
+      "festive"
+    ],
+    "photo_recipe": {
+      "shot": "full-body editorial frame",
+      "pose": "one hand on a railing, body angled away, profile view",
+      "angle": "eye-level camera",
+      "lens": "135mm compressed background",
+      "light": "even overcast daylight",
+      "grade": "warm muted editorial color grade",
+      "setting": "candle-lit evening mandap courtyard with marigold strings"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, full-body editorial frame of an Indian woman wearing an ivory raw silk cocktail dress with clean tailoring and subtle detailing, one hand on a railing, body angled away, profile view, set in candle-lit evening mandap courtyard with marigold strings. 135mm compressed background lens, eye-level camera, even overcast daylight, warm muted editorial color grade, photorealistic, 3:4 framing.",
+    "set": "variety-demo"
+  },
+  {
+    "slug": "riwaayat-rose-gold-evening-maxi-8",
+    "file": "/luxeloop-variety-demo/riwaayat-rose-gold-evening-maxi-8.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Evening Maxi",
+    "designer": "Kaushik & Co.",
+    "catalog_id": 8,
+    "color": "Rose Gold",
+    "color_palette": "rose-gold",
+    "fabric": "Satin Organza",
+    "mood": "romantic",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "photo_recipe": {
+      "shot": "knee-up fashion frame",
+      "pose": "standing frontal and statuesque, arms relaxed",
+      "angle": "subtle high angle",
+      "lens": "50mm natural perspective",
+      "light": "warm golden-hour rim light",
+      "grade": "rich saturated couture grade",
+      "setting": "after-dark rooftop bar with city bokeh"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, knee-up fashion frame of an Indian woman wearing a rose gold satin organza evening maxi with clean tailoring and subtle detailing, standing frontal and statuesque, arms relaxed, set in after-dark rooftop bar with city bokeh. 50mm natural perspective lens, subtle high angle, warm golden-hour rim light, rich saturated couture grade, photorealistic, 3:4 framing.",
+    "set": "variety-demo"
+  },
+  {
+    "slug": "saanjh-midnight-black-sculpted-midi-dress-9",
+    "file": "/luxeloop-variety-demo/saanjh-midnight-black-sculpted-midi-dress-9.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Sculpted Midi Dress",
+    "designer": "Nila House",
+    "catalog_id": 9,
+    "color": "Midnight Black",
+    "color_palette": "midnight-black",
+    "fabric": "Italian Wool",
+    "mood": "minimalist",
+    "occasions": [
+      "cocktail",
+      "reception",
+      "gala"
+    ],
+    "photo_recipe": {
+      "shot": "wide environmental fashion shot with the outfit in context",
+      "pose": "caught mid-stride walking toward camera with fabric in motion",
+      "angle": "subtle high angle",
+      "lens": "85mm portrait",
+      "light": "dappled light through lattice",
+      "grade": "soft film-emulsion grain",
+      "setting": "moody modern lounge with warm architectural lighting"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, wide environmental fashion shot with the outfit in context of an Indian woman wearing a midnight black italian wool sculpted midi dress with clean tailoring and subtle detailing, caught mid-stride walking toward camera with fabric in motion, set in moody modern lounge with warm architectural lighting. 85mm portrait lens, subtle high angle, dappled light through lattice, soft film-emulsion grain, photorealistic, 3:4 framing.",
+    "set": "variety-demo"
+  },
+  {
+    "slug": "samaira-rose-gold-velvet-dinner-jacket-77",
+    "file": "/luxeloop-variety-demo/samaira-rose-gold-velvet-dinner-jacket-77.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Velvet Dinner Jacket",
+    "designer": "Nila House",
+    "catalog_id": 77,
+    "color": "Rose Gold",
+    "color_palette": "rose-gold",
+    "fabric": "Velvet",
+    "mood": "romantic",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "photo_recipe": {
+      "shot": "three-quarter portrait",
+      "pose": "standing in a relaxed three-quarter turn, gaze off camera",
+      "angle": "gentle Dutch tilt for editorial energy",
+      "lens": "135mm compressed background",
+      "light": "moody chiaroscuro with deep shadows",
+      "grade": "cool desaturated grade with warm skin tones",
+      "setting": "dim luxury hotel lobby with marble columns and brass accents"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, three-quarter portrait of an Indian man wearing a rose gold velvet velvet dinner jacket with clean tailoring and subtle detailing, standing in a relaxed three-quarter turn, gaze off camera, set in dim luxury hotel lobby with marble columns and brass accents. 135mm compressed background lens, gentle Dutch tilt for editorial energy, moody chiaroscuro with deep shadows, cool desaturated grade with warm skin tones, photorealistic, 3:4 framing.",
+    "set": "variety-demo"
+  },
+  {
+    "slug": "vihaan-plum-bandhgala-78",
+    "file": "/luxeloop-variety-demo/vihaan-plum-bandhgala-78.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Bandhgala",
+    "designer": "Aaraya Studio",
+    "catalog_id": 78,
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "mood": "royal-heritage",
+    "occasions": [
+      "wedding-guest",
+      "reception",
+      "festive"
+    ],
+    "photo_recipe": {
+      "shot": "knee-up fashion frame",
+      "pose": "standing frontal and statuesque, arms relaxed",
+      "angle": "subtle high angle",
+      "lens": "50mm natural perspective",
+      "light": "backlit halo with lens flare",
+      "grade": "rich saturated couture grade",
+      "setting": "candle-lit evening mandap courtyard with marigold strings"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, knee-up fashion frame of an Indian man wearing a plum matka silk bandhgala with clean tailoring and subtle detailing, standing frontal and statuesque, arms relaxed, set in candle-lit evening mandap courtyard with marigold strings. 50mm natural perspective lens, subtle high angle, backlit halo with lens flare, rich saturated couture grade, photorealistic, 3:4 framing.",
+    "set": "variety-demo"
+  },
+  {
+    "slug": "ayan-ruby-red-resort-co-ord-126",
+    "file": "/luxeloop-variety-demo/ayan-ruby-red-resort-co-ord-126.png",
+    "size": "864x1152",
+    "gender": "unisex",
+    "garment": "Resort Co-ord",
+    "designer": "Atelier 27",
+    "catalog_id": 126,
+    "color": "Ruby",
+    "color_palette": "ruby-red",
+    "fabric": "Linen Silk",
+    "mood": "dramatic",
+    "occasions": [
+      "resort",
+      "travel",
+      "day-event"
+    ],
+    "photo_recipe": {
+      "shot": "full-body editorial frame",
+      "pose": "standing frontal and statuesque, arms relaxed",
+      "angle": "gentle Dutch tilt for editorial energy",
+      "lens": "35mm environmental",
+      "light": "backlit halo with lens flare",
+      "grade": "rich saturated couture grade",
+      "setting": "palm-fringed infinity pool at noon"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, full-body editorial frame of an androgynous South Asian model wearing a ruby linen silk resort co-ord with clean tailoring and subtle detailing, standing frontal and statuesque, arms relaxed, set in palm-fringed infinity pool at noon. 35mm environmental lens, gentle Dutch tilt for editorial energy, backlit halo with lens flare, rich saturated couture grade, photorealistic, 3:4 framing.",
+    "set": "variety-demo"
+  },
+  {
+    "slug": "kayaan-ruby-red-tailored-suit-13",
+    "file": "/luxeloop-batch4/kayaan-ruby-red-tailored-suit-13.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Tailored Suit",
+    "designer": "House of Serein",
+    "catalog_id": 13,
+    "color": "Ruby",
+    "color_palette": "ruby-red",
+    "fabric": "Crepe Satin",
+    "mood": "dramatic",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "reception"
+    ],
+    "photo_recipe": {
+      "shot": "cinematic mid-shot with outfit detail still readable",
+      "pose": "leaning against a carved pillar, weight on one hip",
+      "angle": "eye-level camera",
+      "lens": "85mm portrait",
+      "light": "even overcast daylight",
+      "grade": "high-contrast editorial grade",
+      "setting": "evening office lobby with warm accent lighting"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, cinematic mid-shot with outfit detail still readable of an Indian woman wearing a ruby crepe satin tailored suit with clean tailoring and subtle detailing, leaning against a carved pillar, weight on one hip, set in evening office lobby with warm accent lighting. 85mm portrait lens, eye-level camera, even overcast daylight, high-contrast editorial grade, photorealistic, 3:4 framing.",
+    "set": "batch4"
+  },
+  {
+    "slug": "zar-burgundy-embroidered-sharara-14",
+    "file": "/luxeloop-batch4/zar-burgundy-embroidered-sharara-14.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Embroidered Sharara",
+    "designer": "Vespera Couture",
+    "catalog_id": 14,
+    "color": "Burgundy",
+    "color_palette": "burgundy",
+    "fabric": "Velvet",
+    "mood": "romantic",
+    "occasions": [
+      "cocktail",
+      "birthday",
+      "engagement"
+    ],
+    "photo_recipe": {
+      "shot": "three-quarter portrait",
+      "pose": "glancing back over one shoulder toward camera",
+      "angle": "subtle high angle",
+      "lens": "35mm environmental",
+      "light": "moody chiaroscuro with deep shadows",
+      "grade": "cool desaturated grade with warm skin tones",
+      "setting": "brass-and-velvet private club with low pendant lights"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, three-quarter portrait of an Indian woman wearing a burgundy velvet embroidered sharara with clean tailoring and subtle detailing, glancing back over one shoulder toward camera, set in brass-and-velvet private club with low pendant lights. 35mm environmental lens, subtle high angle, moody chiaroscuro with deep shadows, cool desaturated grade with warm skin tones, photorealistic, 3:4 framing.",
+    "set": "batch4"
+  },
+  {
+    "slug": "roshan-cobalt-blue-resort-co-ord-15",
+    "file": "/luxeloop-batch4/roshan-cobalt-blue-resort-co-ord-15.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Resort Co-ord",
+    "designer": "Atelier 27",
+    "catalog_id": 15,
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Linen Silk",
+    "mood": "avant-garde",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "family-celebration"
+    ],
+    "photo_recipe": {
+      "shot": "cinematic mid-shot with outfit detail still readable",
+      "pose": "glancing back over one shoulder toward camera",
+      "angle": "slight low angle for presence",
+      "lens": "50mm natural perspective",
+      "light": "soft directional window light",
+      "grade": "cool desaturated grade with warm skin tones",
+      "setting": "sunlit heritage sandstone arches in warm golden hour light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, cinematic mid-shot with outfit detail still readable of an Indian woman wearing a cobalt linen silk resort co-ord with clean tailoring and subtle detailing, glancing back over one shoulder toward camera, set in sunlit heritage sandstone arches in warm golden hour light. 50mm natural perspective lens, slight low angle for presence, soft directional window light, cool desaturated grade with warm skin tones, photorealistic, 3:4 framing.",
+    "set": "batch4"
+  },
+  {
+    "slug": "shahi-sage-green-anarkali-set-16",
+    "file": "/luxeloop-batch4/shahi-sage-green-anarkali-set-16.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Anarkali Set",
+    "designer": "Kaushik & Co.",
+    "catalog_id": 16,
+    "color": "Sage",
+    "color_palette": "sage-green",
+    "fabric": "Linen Silk",
+    "mood": "minimalist",
+    "occasions": [
+      "resort",
+      "holiday",
+      "day-event"
+    ],
+    "photo_recipe": {
+      "shot": "three-quarter portrait",
+      "pose": "standing in a relaxed three-quarter turn, gaze off camera",
+      "angle": "gentle Dutch tilt for editorial energy",
+      "lens": "135mm compressed background",
+      "light": "backlit halo with lens flare",
+      "grade": "warm muted editorial color grade",
+      "setting": "palm-fringed infinity pool at noon"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, three-quarter portrait of an Indian woman wearing a sage linen silk anarkali set with clean tailoring and subtle detailing, standing in a relaxed three-quarter turn, gaze off camera, set in palm-fringed infinity pool at noon. 135mm compressed background lens, gentle Dutch tilt for editorial energy, backlit halo with lens flare, warm muted editorial color grade, photorealistic, 3:4 framing.",
+    "set": "batch4"
+  },
+  {
+    "slug": "sunehri-ivory-gold-silk-sari-17",
+    "file": "/luxeloop-batch4/sunehri-ivory-gold-silk-sari-17.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Silk Sari",
+    "designer": "Nila House",
+    "catalog_id": 17,
+    "color": "Ivory",
+    "color_palette": "ivory-gold",
+    "fabric": "Raw Silk",
+    "mood": "old-money",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "red-carpet"
+    ],
+    "photo_recipe": {
+      "shot": "full-body editorial frame",
+      "pose": "adjusting the dupatta with both hands, glance lowered",
+      "angle": "eye-level camera",
+      "lens": "50mm natural perspective",
+      "light": "dappled light through lattice",
+      "grade": "high-contrast editorial grade",
+      "setting": "after-dark rooftop bar with city bokeh"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, full-body editorial frame of an Indian woman wearing an ivory raw silk silk sari with clean tailoring and subtle detailing, adjusting the dupatta with both hands, glance lowered, set in after-dark rooftop bar with city bokeh. 50mm natural perspective lens, eye-level camera, dappled light through lattice, high-contrast editorial grade, photorealistic, 3:4 framing.",
+    "set": "batch4"
+  },
+  {
+    "slug": "ayan-emerald-tailored-suit-18",
+    "file": "/luxeloop-batch4/ayan-emerald-tailored-suit-18.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Tailored Suit",
+    "designer": "Ruhani Atelier",
+    "catalog_id": 18,
+    "color": "Emerald",
+    "color_palette": "emerald",
+    "fabric": "Silk Brocade",
+    "mood": "royal-heritage",
+    "occasions": [
+      "cocktail",
+      "reception",
+      "gala"
+    ],
+    "photo_recipe": {
+      "shot": "knee-up fashion frame",
+      "pose": "one hand on a railing, body angled away, profile view",
+      "angle": "subtle high angle",
+      "lens": "35mm environmental",
+      "light": "soft directional window light",
+      "grade": "rich saturated couture grade",
+      "setting": "brass-and-velvet private club with low pendant lights"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, knee-up fashion frame of an Indian woman wearing an emerald silk brocade tailored suit with clean tailoring and subtle detailing, one hand on a railing, body angled away, profile view, set in brass-and-velvet private club with low pendant lights. 35mm environmental lens, subtle high angle, soft directional window light, rich saturated couture grade, photorealistic, 3:4 framing.",
+    "set": "batch4"
+  },
+  {
+    "slug": "dev-cobalt-blue-anarkali-set-19",
+    "file": "/luxeloop-batch4/dev-cobalt-blue-anarkali-set-19.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Anarkali Set",
+    "designer": "Aaraya Studio",
+    "catalog_id": 19,
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "mood": "avant-garde",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "photo_recipe": {
+      "shot": "wide environmental fashion shot with the outfit in context",
+      "pose": "caught mid-stride walking toward camera with fabric in motion",
+      "angle": "gentle Dutch tilt for editorial energy",
+      "lens": "85mm portrait",
+      "light": "warm golden-hour rim light",
+      "grade": "soft film-emulsion grain",
+      "setting": "carved stone courtyard in soft afternoon light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, wide environmental fashion shot with the outfit in context of an Indian woman wearing a cobalt chanderi silk anarkali set with clean tailoring and subtle detailing, caught mid-stride walking toward camera with fabric in motion, set in carved stone courtyard in soft afternoon light. 85mm portrait lens, gentle Dutch tilt for editorial energy, warm golden-hour rim light, soft film-emulsion grain, photorealistic, 3:4 framing.",
+    "set": "batch4"
+  },
+  {
+    "slug": "mirza-rose-gold-evening-maxi-20",
+    "file": "/luxeloop-batch4/mirza-rose-gold-evening-maxi-20.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Evening Maxi",
+    "designer": "Maison Arjun",
+    "catalog_id": 20,
+    "color": "Rose Gold",
+    "color_palette": "rose-gold",
+    "fabric": "Satin Organza",
+    "mood": "romantic",
+    "occasions": [
+      "cocktail",
+      "birthday",
+      "engagement"
+    ],
+    "photo_recipe": {
+      "shot": "three-quarter portrait",
+      "pose": "caught mid-laugh with head tilted, candid energy",
+      "angle": "slight low angle for presence",
+      "lens": "135mm compressed background",
+      "light": "backlit halo with lens flare",
+      "grade": "cool desaturated grade with warm skin tones",
+      "setting": "neon-lit luxury bar corner with warm spill light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, three-quarter portrait of an Indian woman wearing a rose gold satin organza evening maxi with clean tailoring and subtle detailing, caught mid-laugh with head tilted, candid energy, set in neon-lit luxury bar corner with warm spill light. 135mm compressed background lens, slight low angle for presence, backlit halo with lens flare, cool desaturated grade with warm skin tones, photorealistic, 3:4 framing.",
+    "set": "batch4"
+  },
+  {
+    "slug": "shahi-burgundy-tailored-suit-82",
+    "file": "/luxeloop-batch4/shahi-burgundy-tailored-suit-82.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Tailored Suit",
+    "designer": "Vespera Couture",
+    "catalog_id": 82,
+    "color": "Burgundy",
+    "color_palette": "burgundy",
+    "fabric": "Velvet",
+    "mood": "romantic",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "photo_recipe": {
+      "shot": "knee-up fashion frame",
+      "pose": "hands in pockets, chin lifted, direct confident gaze",
+      "angle": "slight low angle for presence",
+      "lens": "50mm natural perspective",
+      "light": "dappled light through lattice",
+      "grade": "warm muted editorial color grade",
+      "setting": "carved stone courtyard in soft afternoon light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, knee-up fashion frame of an Indian man wearing a burgundy velvet tailored suit with clean tailoring and subtle detailing, hands in pockets, chin lifted, direct confident gaze, set in carved stone courtyard in soft afternoon light. 50mm natural perspective lens, slight low angle for presence, dappled light through lattice, warm muted editorial color grade, photorealistic, 3:4 framing.",
+    "set": "batch4"
+  },
+  {
+    "slug": "zar-ivory-gold-resort-co-ord-83",
+    "file": "/luxeloop-batch4/zar-ivory-gold-resort-co-ord-83.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Resort Co-ord",
+    "designer": "Maison Arjun",
+    "catalog_id": 83,
+    "color": "Ivory",
+    "color_palette": "ivory-gold",
+    "fabric": "Linen Silk",
+    "mood": "old-money",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "photo_recipe": {
+      "shot": "full-body editorial frame",
+      "pose": "caught mid-laugh with head tilted, candid energy",
+      "angle": "subtle high angle",
+      "lens": "35mm environmental",
+      "light": "dappled light through lattice",
+      "grade": "high-contrast editorial grade",
+      "setting": "after-dark rooftop bar with city bokeh"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, full-body editorial frame of an Indian man wearing an ivory linen silk resort co-ord with clean tailoring and subtle detailing, caught mid-laugh with head tilted, candid energy, set in after-dark rooftop bar with city bokeh. 35mm environmental lens, subtle high angle, dappled light through lattice, high-contrast editorial grade, photorealistic, 3:4 framing.",
+    "set": "batch4"
+  },
+  {
+    "slug": "riwaayat-saffron-nehru-jacket-set-84",
+    "file": "/luxeloop-batch4/riwaayat-saffron-nehru-jacket-set-84.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Nehru Jacket Set",
+    "designer": "Ruhani Atelier",
+    "catalog_id": 84,
+    "color": "Saffron",
+    "color_palette": "saffron",
+    "fabric": "Handloom Cotton Silk",
+    "mood": "festive",
+    "occasions": [
+      "formal",
+      "black-tie",
+      "gala"
+    ],
+    "photo_recipe": {
+      "shot": "wide environmental fashion shot with the outfit in context",
+      "pose": "adjusting the dupatta with both hands, glance lowered",
+      "angle": "gentle Dutch tilt for editorial energy",
+      "lens": "85mm portrait",
+      "light": "moody chiaroscuro with deep shadows",
+      "grade": "soft film-emulsion grain",
+      "setting": "modern corporate atrium with glass and travertine"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, wide environmental fashion shot with the outfit in context of an Indian man wearing a saffron handloom cotton silk nehru jacket set with clean tailoring and subtle detailing, adjusting the dupatta with both hands, glance lowered, set in modern corporate atrium with glass and travertine. 85mm portrait lens, gentle Dutch tilt for editorial energy, moody chiaroscuro with deep shadows, soft film-emulsion grain, photorealistic, 3:4 framing.",
+    "set": "batch4"
+  },
+  {
+    "slug": "iyla-ruby-red-structured-blazer-85",
+    "file": "/luxeloop-batch4/iyla-ruby-red-structured-blazer-85.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Structured Blazer",
+    "designer": "Atelier 27",
+    "catalog_id": 85,
+    "color": "Ruby",
+    "color_palette": "ruby-red",
+    "fabric": "Italian Wool",
+    "mood": "dramatic",
+    "occasions": [
+      "formal",
+      "black-tie",
+      "reception"
+    ],
+    "photo_recipe": {
+      "shot": "knee-up fashion frame",
+      "pose": "seated on stone steps, elbows resting on knees",
+      "angle": "subtle high angle",
+      "lens": "135mm compressed background",
+      "light": "even overcast daylight",
+      "grade": "soft film-emulsion grain",
+      "setting": "modern corporate atrium with glass and travertine"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, knee-up fashion frame of an Indian man wearing a ruby italian wool structured blazer with clean tailoring and subtle detailing, seated on stone steps, elbows resting on knees, set in modern corporate atrium with glass and travertine. 135mm compressed background lens, subtle high angle, even overcast daylight, soft film-emulsion grain, photorealistic, 3:4 framing.",
+    "set": "batch4"
+  },
+  {
+    "slug": "ayan-cobalt-blue-formal-three-piece-86",
+    "file": "/luxeloop-batch4/ayan-cobalt-blue-formal-three-piece-86.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Formal Three-Piece",
+    "designer": "Kaushik & Co.",
+    "catalog_id": 86,
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Italian Wool",
+    "mood": "avant-garde",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "work-event"
+    ],
+    "photo_recipe": {
+      "shot": "wide environmental fashion shot with the outfit in context",
+      "pose": "caught mid-stride walking toward camera with fabric in motion",
+      "angle": "gentle Dutch tilt for editorial energy",
+      "lens": "35mm environmental",
+      "light": "soft directional window light",
+      "grade": "high-contrast editorial grade",
+      "setting": "quiet minimalist art gallery with directional natural light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, wide environmental fashion shot with the outfit in context of an Indian man wearing a cobalt italian wool formal three-piece with clean tailoring and subtle detailing, caught mid-stride walking toward camera with fabric in motion, set in quiet minimalist art gallery with directional natural light. 35mm environmental lens, gentle Dutch tilt for editorial energy, soft directional window light, high-contrast editorial grade, photorealistic, 3:4 framing.",
+    "set": "batch4"
+  },
+  {
+    "slug": "nazaakat-pearl-silver-luxury-knit-set-128",
+    "file": "/luxeloop-batch4/nazaakat-pearl-silver-luxury-knit-set-128.png",
+    "size": "864x1152",
+    "gender": "unisex",
+    "garment": "Luxury Knit Set",
+    "designer": "Vespera Couture",
+    "catalog_id": 128,
+    "color": "Pearl",
+    "color_palette": "pearl-silver",
+    "fabric": "Raw Silk",
+    "mood": "soft-glam",
+    "occasions": [
+      "resort",
+      "holiday",
+      "cocktail"
+    ],
+    "photo_recipe": {
+      "shot": "wide environmental fashion shot with the outfit in context",
+      "pose": "leaning against a carved pillar, weight on one hip",
+      "angle": "subtle high angle",
+      "lens": "135mm compressed background",
+      "light": "warm golden-hour rim light",
+      "grade": "high-contrast editorial grade",
+      "setting": "cliffside cabana with linen curtains in sea breeze"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, wide environmental fashion shot with the outfit in context of an androgynous South Asian model wearing a pearl raw silk luxury knit set with clean tailoring and subtle detailing, leaning against a carved pillar, weight on one hip, set in cliffside cabana with linen curtains in sea breeze. 135mm compressed background lens, subtle high angle, warm golden-hour rim light, high-contrast editorial grade, photorealistic, 3:4 framing.",
+    "set": "batch4"
+  },
+  {
+    "slug": "zar-saffron-bandhgala-129",
+    "file": "/luxeloop-batch4/zar-saffron-bandhgala-129.png",
+    "size": "864x1152",
+    "gender": "unisex",
+    "garment": "Bandhgala",
+    "designer": "Aaraya Studio",
+    "catalog_id": 129,
+    "color": "Saffron",
+    "color_palette": "saffron",
+    "fabric": "Handloom Cotton Silk",
+    "mood": "festive",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "gala"
+    ],
+    "photo_recipe": {
+      "shot": "cinematic mid-shot with outfit detail still readable",
+      "pose": "hands in pockets, chin lifted, direct confident gaze",
+      "angle": "subtle high angle",
+      "lens": "85mm portrait",
+      "light": "even overcast daylight",
+      "grade": "cool desaturated grade with warm skin tones",
+      "setting": "sunlit heritage sandstone arches in warm golden hour light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, cinematic mid-shot with outfit detail still readable of an androgynous South Asian model wearing a saffron handloom cotton silk bandhgala with clean tailoring and subtle detailing, hands in pockets, chin lifted, direct confident gaze, set in sunlit heritage sandstone arches in warm golden hour light. 85mm portrait lens, subtle high angle, even overcast daylight, cool desaturated grade with warm skin tones, photorealistic, 3:4 framing.",
+    "set": "batch4"
+  },
+  {
+    "slug": "nazaakat-midnight-black-resort-co-ord-21",
+    "file": "/luxeloop-batch5/nazaakat-midnight-black-resort-co-ord-21.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Resort Co-ord",
+    "designer": "Atelier 27",
+    "catalog_id": 21,
+    "color": "Midnight Black",
+    "color_palette": "midnight-black",
+    "fabric": "Linen Silk",
+    "mood": "minimalist",
+    "occasions": [
+      "resort",
+      "holiday",
+      "day-event"
+    ],
+    "photo_recipe": {
+      "shot": "wide environmental fashion shot with the outfit in context",
+      "pose": "standing frontal and statuesque, arms relaxed",
+      "angle": "gentle Dutch tilt for editorial energy",
+      "lens": "135mm compressed background",
+      "light": "moody chiaroscuro with deep shadows",
+      "grade": "rich saturated couture grade",
+      "setting": "cliffside cabana with linen curtains in sea breeze"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, wide environmental fashion shot with the outfit in context of an Indian woman wearing a midnight black linen silk resort co-ord with clean tailoring and subtle detailing, standing frontal and statuesque, arms relaxed, set in cliffside cabana with linen curtains in sea breeze. Indian editorial fashion magazine aesthetic, 135mm compressed background lens, gentle Dutch tilt for editorial energy, moody chiaroscuro with deep shadows, rich saturated couture grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "batch5"
+  },
+  {
+    "slug": "zoya-plum-sculpted-midi-dress-22",
+    "file": "/luxeloop-batch5/zoya-plum-sculpted-midi-dress-22.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Sculpted Midi Dress",
+    "designer": "House of Serein",
+    "catalog_id": 22,
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Matka Silk",
+    "mood": "royal-heritage",
+    "occasions": [
+      "sangeet",
+      "wedding-guest",
+      "festive"
+    ],
+    "photo_recipe": {
+      "shot": "knee-up fashion frame",
+      "pose": "seated on stone steps, elbows resting on knees",
+      "angle": "slight low angle for presence",
+      "lens": "50mm natural perspective",
+      "light": "even overcast daylight",
+      "grade": "high-contrast editorial grade",
+      "setting": "moonlit garden terrace with fire bowls"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, knee-up fashion frame of an Indian woman wearing a plum matka silk sculpted midi dress with clean tailoring and subtle detailing, seated on stone steps, elbows resting on knees, set in moonlit garden terrace with fire bowls. Indian editorial fashion magazine aesthetic, 50mm natural perspective lens, slight low angle for presence, even overcast daylight, high-contrast editorial grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "batch5"
+  },
+  {
+    "slug": "samaira-saffron-cape-gown-23",
+    "file": "/luxeloop-batch5/samaira-saffron-cape-gown-23.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Cape Gown",
+    "designer": "Kaushik & Co.",
+    "catalog_id": 23,
+    "color": "Saffron",
+    "color_palette": "saffron",
+    "fabric": "Handloom Cotton Silk",
+    "mood": "festive",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "photo_recipe": {
+      "shot": "cinematic mid-shot with outfit detail still readable",
+      "pose": "hands in pockets, chin lifted, direct confident gaze",
+      "angle": "subtle high angle",
+      "lens": "35mm environmental",
+      "light": "dappled light through lattice",
+      "grade": "soft film-emulsion grain",
+      "setting": "grand ballroom foyer under a sculptural chandelier"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, cinematic mid-shot with outfit detail still readable of an Indian woman wearing a saffron handloom cotton silk cape gown with clean tailoring and subtle detailing, hands in pockets, chin lifted, direct confident gaze, set in grand ballroom foyer under a sculptural chandelier. Indian editorial fashion magazine aesthetic, 35mm environmental lens, subtle high angle, dappled light through lattice, soft film-emulsion grain, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "batch5"
+  },
+  {
+    "slug": "vihaan-ruby-red-embroidered-sharara-24",
+    "file": "/luxeloop-batch5/vihaan-ruby-red-embroidered-sharara-24.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Embroidered Sharara",
+    "designer": "Ruhani Atelier",
+    "catalog_id": 24,
+    "color": "Ruby",
+    "color_palette": "ruby-red",
+    "fabric": "Crepe Satin",
+    "mood": "dramatic",
+    "occasions": [
+      "wedding-guest",
+      "sangeet",
+      "festive"
+    ],
+    "photo_recipe": {
+      "shot": "full-body editorial frame",
+      "pose": "leaning against a carved pillar, weight on one hip",
+      "angle": "eye-level camera",
+      "lens": "85mm portrait",
+      "light": "soft directional window light",
+      "grade": "warm muted editorial color grade",
+      "setting": "sunlit heritage sandstone arches in warm golden hour light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, full-body editorial frame of an Indian woman wearing a ruby crepe satin embroidered sharara with clean tailoring and subtle detailing, leaning against a carved pillar, weight on one hip, set in sunlit heritage sandstone arches in warm golden hour light. Indian editorial fashion magazine aesthetic, 85mm portrait lens, eye-level camera, soft directional window light, warm muted editorial color grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "batch5"
+  },
+  {
+    "slug": "aarohi-champagne-gown-25",
+    "file": "/luxeloop-batch5/aarohi-champagne-gown-25.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Gown",
+    "designer": "Maison Arjun",
+    "catalog_id": 25,
+    "color": "Champagne",
+    "color_palette": "champagne",
+    "fabric": "Tulle and Sequin",
+    "mood": "gala-ready",
+    "occasions": [
+      "wedding-guest",
+      "mehendi",
+      "festive"
+    ],
+    "photo_recipe": {
+      "shot": "full-body editorial frame",
+      "pose": "leaning against a carved pillar, weight on one hip",
+      "angle": "eye-level camera",
+      "lens": "35mm environmental",
+      "light": "backlit halo with lens flare",
+      "grade": "soft film-emulsion grain",
+      "setting": "sunlit heritage sandstone arches in warm golden hour light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, full-body editorial frame of an Indian woman wearing a champagne tulle and sequin gown with clean tailoring and subtle detailing, leaning against a carved pillar, weight on one hip, set in sunlit heritage sandstone arches in warm golden hour light. Indian editorial fashion magazine aesthetic, 35mm environmental lens, eye-level camera, backlit halo with lens flare, soft film-emulsion grain, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "batch5"
+  },
+  {
+    "slug": "gul-sage-green-lehenga-26",
+    "file": "/luxeloop-batch5/gul-sage-green-lehenga-26.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Lehenga",
+    "designer": "Aaraya Studio",
+    "catalog_id": 26,
+    "color": "Sage",
+    "color_palette": "sage-green",
+    "fabric": "Linen Silk",
+    "mood": "minimalist",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "photo_recipe": {
+      "shot": "knee-up fashion frame",
+      "pose": "one hand on a railing, body angled away, profile view",
+      "angle": "subtle high angle",
+      "lens": "135mm compressed background",
+      "light": "warm golden-hour rim light",
+      "grade": "rich saturated couture grade",
+      "setting": "after-dark rooftop bar with city bokeh"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, knee-up fashion frame of an Indian woman wearing a sage linen silk lehenga with clean tailoring and subtle detailing, one hand on a railing, body angled away, profile view, set in after-dark rooftop bar with city bokeh. Indian editorial fashion magazine aesthetic, 135mm compressed background lens, subtle high angle, warm golden-hour rim light, rich saturated couture grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "batch5"
+  },
+  {
+    "slug": "tara-pearl-silver-kurta-set-27",
+    "file": "/luxeloop-batch5/tara-pearl-silver-kurta-set-27.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Kurta Set",
+    "designer": "Nila House",
+    "catalog_id": 27,
+    "color": "Pearl",
+    "color_palette": "pearl-silver",
+    "fabric": "Georgette",
+    "mood": "soft-glam",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "family-celebration"
+    ],
+    "photo_recipe": {
+      "shot": "wide environmental fashion shot with the outfit in context",
+      "pose": "glancing back over one shoulder toward camera",
+      "angle": "gentle Dutch tilt for editorial energy",
+      "lens": "85mm portrait",
+      "light": "moody chiaroscuro with deep shadows",
+      "grade": "cool desaturated grade with warm skin tones",
+      "setting": "sunlit heritage sandstone arches in warm golden hour light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, wide environmental fashion shot with the outfit in context of an Indian woman wearing a pearl georgette kurta set with clean tailoring and subtle detailing, glancing back over one shoulder toward camera, set in sunlit heritage sandstone arches in warm golden hour light. Indian editorial fashion magazine aesthetic, 85mm portrait lens, gentle Dutch tilt for editorial energy, moody chiaroscuro with deep shadows, cool desaturated grade with warm skin tones, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "batch5"
+  },
+  {
+    "slug": "aks-burgundy-cocktail-dress-28",
+    "file": "/luxeloop-batch5/aks-burgundy-cocktail-dress-28.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Cocktail Dress",
+    "designer": "Vespera Couture",
+    "catalog_id": 28,
+    "color": "Burgundy",
+    "color_palette": "burgundy",
+    "fabric": "Velvet",
+    "mood": "romantic",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "reception"
+    ],
+    "photo_recipe": {
+      "shot": "cinematic mid-shot with outfit detail still readable",
+      "pose": "caught mid-stride walking toward camera with fabric in motion",
+      "angle": "slight low angle for presence",
+      "lens": "50mm natural perspective",
+      "light": "even overcast daylight",
+      "grade": "warm muted editorial color grade",
+      "setting": "quiet minimalist art gallery with directional natural light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, cinematic mid-shot with outfit detail still readable of an Indian woman wearing a burgundy velvet cocktail dress with clean tailoring and subtle detailing, caught mid-stride walking toward camera with fabric in motion, set in quiet minimalist art gallery with directional natural light. Indian editorial fashion magazine aesthetic, 50mm natural perspective lens, slight low angle for presence, even overcast daylight, warm muted editorial color grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "batch5"
+  },
+  {
+    "slug": "nazaakat-champagne-bandhgala-87",
+    "file": "/luxeloop-batch5/nazaakat-champagne-bandhgala-87.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Bandhgala",
+    "designer": "Aaraya Studio",
+    "catalog_id": 87,
+    "color": "Champagne",
+    "color_palette": "champagne",
+    "fabric": "Tulle and Sequin",
+    "mood": "gala-ready",
+    "occasions": [
+      "wedding-guest",
+      "festive",
+      "family-celebration"
+    ],
+    "photo_recipe": {
+      "shot": "cinematic mid-shot with outfit detail still readable",
+      "pose": "standing in a relaxed three-quarter turn, gaze off camera",
+      "angle": "slight low angle for presence",
+      "lens": "85mm portrait",
+      "light": "backlit halo with lens flare",
+      "grade": "rich saturated couture grade",
+      "setting": "marble baradari pavilion with soft afternoon light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, cinematic mid-shot with outfit detail still readable of an Indian man wearing a champagne tulle and sequin bandhgala with clean tailoring and subtle detailing, standing in a relaxed three-quarter turn, gaze off camera, set in marble baradari pavilion with soft afternoon light. Indian editorial fashion magazine aesthetic, 85mm portrait lens, slight low angle for presence, backlit halo with lens flare, rich saturated couture grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "batch5"
+  },
+  {
+    "slug": "mehr-sage-green-tailored-suit-88",
+    "file": "/luxeloop-batch5/mehr-sage-green-tailored-suit-88.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Tailored Suit",
+    "designer": "Vespera Couture",
+    "catalog_id": 88,
+    "color": "Sage",
+    "color_palette": "sage-green",
+    "fabric": "Linen Silk",
+    "mood": "minimalist",
+    "occasions": [
+      "black-tie",
+      "gala",
+      "reception"
+    ],
+    "photo_recipe": {
+      "shot": "three-quarter portrait",
+      "pose": "standing frontal and statuesque, arms relaxed",
+      "angle": "eye-level camera",
+      "lens": "50mm natural perspective",
+      "light": "warm golden-hour rim light",
+      "grade": "cool desaturated grade with warm skin tones",
+      "setting": "after-dark rooftop bar with city bokeh"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, three-quarter portrait of an Indian man wearing a sage linen silk tailored suit with clean tailoring and subtle detailing, standing frontal and statuesque, arms relaxed, set in after-dark rooftop bar with city bokeh. Indian editorial fashion magazine aesthetic, 50mm natural perspective lens, eye-level camera, warm golden-hour rim light, cool desaturated grade with warm skin tones, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "batch5"
+  },
+  {
+    "slug": "sunehri-cobalt-blue-sherwani-89",
+    "file": "/luxeloop-batch5/sunehri-cobalt-blue-sherwani-89.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Sherwani",
+    "designer": "Maison Arjun",
+    "catalog_id": 89,
+    "color": "Cobalt",
+    "color_palette": "cobalt-blue",
+    "fabric": "Chanderi Silk",
+    "mood": "avant-garde",
+    "occasions": [
+      "festive",
+      "puja",
+      "day-wedding"
+    ],
+    "photo_recipe": {
+      "shot": "full-body editorial frame",
+      "pose": "one hand on a railing, body angled away, profile view",
+      "angle": "eye-level camera",
+      "lens": "85mm portrait",
+      "light": "soft directional window light",
+      "grade": "warm muted editorial color grade",
+      "setting": "terrace overlooking festive fireworks at dusk"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, full-body editorial frame of an Indian man wearing a cobalt chanderi silk sherwani with clean tailoring and subtle detailing, one hand on a railing, body angled away, profile view, set in terrace overlooking festive fireworks at dusk. Indian editorial fashion magazine aesthetic, 85mm portrait lens, eye-level camera, soft directional window light, warm muted editorial color grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "batch5"
+  },
+  {
+    "slug": "noor-plum-resort-co-ord-90",
+    "file": "/luxeloop-batch5/noor-plum-resort-co-ord-90.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Resort Co-ord",
+    "designer": "Nila House",
+    "catalog_id": 90,
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Linen Silk",
+    "mood": "royal-heritage",
+    "occasions": [
+      "wedding-guest",
+      "reception",
+      "festive"
+    ],
+    "photo_recipe": {
+      "shot": "full-body editorial frame",
+      "pose": "adjusting the dupatta with both hands, glance lowered",
+      "angle": "slight low angle for presence",
+      "lens": "50mm natural perspective",
+      "light": "even overcast daylight",
+      "grade": "rich saturated couture grade",
+      "setting": "marble baradari pavilion with soft afternoon light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, full-body editorial frame of an Indian man wearing a plum linen silk resort co-ord with clean tailoring and subtle detailing, adjusting the dupatta with both hands, glance lowered, set in marble baradari pavilion with soft afternoon light. Indian editorial fashion magazine aesthetic, 50mm natural perspective lens, slight low angle for presence, even overcast daylight, rich saturated couture grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "batch5"
+  },
+  {
+    "slug": "dev-emerald-structured-blazer-91",
+    "file": "/luxeloop-batch5/dev-emerald-structured-blazer-91.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Structured Blazer",
+    "designer": "Ruhani Atelier",
+    "catalog_id": 91,
+    "color": "Emerald",
+    "color_palette": "emerald",
+    "fabric": "Italian Wool",
+    "mood": "royal-heritage",
+    "occasions": [
+      "formal",
+      "black-tie",
+      "gala"
+    ],
+    "photo_recipe": {
+      "shot": "three-quarter portrait",
+      "pose": "hands in pockets, chin lifted, direct confident gaze",
+      "angle": "gentle Dutch tilt for editorial energy",
+      "lens": "135mm compressed background",
+      "light": "dappled light through lattice",
+      "grade": "soft film-emulsion grain",
+      "setting": "quiet minimalist art gallery with directional natural light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, three-quarter portrait of an Indian man wearing an emerald italian wool structured blazer with clean tailoring and subtle detailing, hands in pockets, chin lifted, direct confident gaze, set in quiet minimalist art gallery with directional natural light. Indian editorial fashion magazine aesthetic, 135mm compressed background lens, gentle Dutch tilt for editorial energy, dappled light through lattice, soft film-emulsion grain, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "batch5"
+  },
+  {
+    "slug": "noor-burgundy-oversized-blazer-130",
+    "file": "/luxeloop-batch5/noor-burgundy-oversized-blazer-130.png",
+    "size": "864x1152",
+    "gender": "unisex",
+    "garment": "Oversized Blazer",
+    "designer": "Maison Arjun",
+    "catalog_id": 130,
+    "color": "Burgundy",
+    "color_palette": "burgundy",
+    "fabric": "Italian Wool",
+    "mood": "romantic",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "work-event"
+    ],
+    "photo_recipe": {
+      "shot": "knee-up fashion frame",
+      "pose": "one hand on a railing, body angled away, profile view",
+      "angle": "slight low angle for presence",
+      "lens": "50mm natural perspective",
+      "light": "soft directional window light",
+      "grade": "warm muted editorial color grade",
+      "setting": "evening office lobby with warm accent lighting"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, knee-up fashion frame of an androgynous South Asian model wearing a burgundy italian wool oversized blazer with clean tailoring and subtle detailing, one hand on a railing, body angled away, profile view, set in evening office lobby with warm accent lighting. Indian editorial fashion magazine aesthetic, 50mm natural perspective lens, slight low angle for presence, soft directional window light, warm muted editorial color grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "batch5"
+  },
+  {
+    "slug": "samaira-plum-structured-trench-coat-131",
+    "file": "/luxeloop-batch5/samaira-plum-structured-trench-coat-131.png",
+    "size": "864x1152",
+    "gender": "unisex",
+    "garment": "Structured Trench Coat",
+    "designer": "House of Serein",
+    "catalog_id": 131,
+    "color": "Plum",
+    "color_palette": "plum",
+    "fabric": "Linen Silk",
+    "mood": "royal-heritage",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "work-event"
+    ],
+    "photo_recipe": {
+      "shot": "full-body editorial frame",
+      "pose": "glancing back over one shoulder toward camera",
+      "angle": "gentle Dutch tilt for editorial energy",
+      "lens": "35mm environmental",
+      "light": "soft directional window light",
+      "grade": "soft film-emulsion grain",
+      "setting": "evening office lobby with warm accent lighting"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, full-body editorial frame of an androgynous South Asian model wearing a plum linen silk structured trench coat with clean tailoring and subtle detailing, glancing back over one shoulder toward camera, set in evening office lobby with warm accent lighting. Indian editorial fashion magazine aesthetic, 35mm environmental lens, gentle Dutch tilt for editorial energy, soft directional window light, soft film-emulsion grain, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "batch5"
+  },
+  {
+    "slug": "ayan-crisp-white-silver-tailored-suit-141",
+    "file": "/luxeloop-final30/ayan-crisp-white-silver-tailored-suit-141.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Tailored Suit",
+    "designer": "Kaushik & Co.",
+    "catalog_id": 141,
+    "color": "Crisp White",
+    "color_palette": "crisp-white-silver",
+    "color_family": "airy",
+    "fabric": "Italian Wool",
+    "mood": "soft-minimal",
+    "occasions": [
+      "wedding-guest",
+      "reception",
+      "gala"
+    ],
+    "model_card": {
+      "skin": "medium brown skin tone",
+      "hair": "braided updo woven with fresh flowers"
+    },
+    "photo_recipe": {
+      "shot": "knee-up fashion frame",
+      "pose": "seated on stone steps with elbows resting on knees",
+      "angle": "subtle high angle",
+      "lens": "35mm environmental",
+      "grade": "high-contrast editorial grade",
+      "setting": "a marble pavilion beside a lotus pool at golden hour"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, knee-up fashion frame of an Indian woman with medium brown skin tone and braided updo woven with fresh flowers, wearing a crisp white italian wool tailored suit with clean tailoring and subtle detailing, seated on stone steps with elbows resting on knees, set in a marble pavilion beside a lotus pool at golden hour. Indian editorial fashion magazine aesthetic, 35mm environmental lens, subtle high angle, high-contrast editorial grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "shahi-burnt-orange-silk-sari-142",
+    "file": "/luxeloop-final30/shahi-burnt-orange-silk-sari-142.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Silk Sari",
+    "designer": "Ruhani Atelier",
+    "catalog_id": 142,
+    "color": "Burnt Orange",
+    "color_palette": "burnt-orange",
+    "color_family": "warm",
+    "fabric": "Matka Silk",
+    "mood": "festive-bold",
+    "occasions": [
+      "festive",
+      "wedding-guest",
+      "family-celebration"
+    ],
+    "model_card": {
+      "skin": "deep dusky skin tone",
+      "hair": "shoulder-length wavy bob"
+    },
+    "photo_recipe": {
+      "shot": "full-body editorial frame",
+      "pose": "standing in contrapposto with one hand on the hip",
+      "angle": "eye-level camera",
+      "lens": "50mm natural perspective",
+      "grade": "soft film-emulsion grain",
+      "setting": "a lush monsoon courtyard garden with rain-wet foliage in moody overcast light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, full-body editorial frame of an Indian woman with deep dusky skin tone and shoulder-length wavy bob, wearing a burnt orange matka silk silk sari with clean tailoring and subtle detailing, standing in contrapposto with one hand on the hip, set in a lush monsoon courtyard garden with rain-wet foliage in moody overcast light. Indian editorial fashion magazine aesthetic, 50mm natural perspective lens, eye-level camera, soft film-emulsion grain, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "roshan-mint-sage-kurta-set-143",
+    "file": "/luxeloop-final30/roshan-mint-sage-kurta-set-143.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Kurta Set",
+    "designer": "Nila House",
+    "catalog_id": 143,
+    "color": "Mint Sage",
+    "color_palette": "mint-sage",
+    "color_family": "airy",
+    "fabric": "Linen Silk",
+    "mood": "soft-minimal",
+    "occasions": [
+      "cocktail",
+      "reception",
+      "birthday"
+    ],
+    "model_card": {
+      "skin": "deep-toned skin",
+      "hair": "natural curls worn loose"
+    },
+    "photo_recipe": {
+      "shot": "waist-up detail shot foregrounding the embroidery and tailoring",
+      "pose": "walking mid-stride so the fabric flares behind",
+      "angle": "gentle Dutch tilt for editorial energy",
+      "lens": "85mm portrait",
+      "grade": "cool desaturated grade with warm skin tones",
+      "setting": "a twilight rooftop terrace with string lights and city bokeh"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, waist-up detail shot foregrounding the embroidery and tailoring of an Indian woman with deep-toned skin and natural curls worn loose, wearing a mint sage linen silk kurta set with clean tailoring and subtle detailing, walking mid-stride so the fabric flares behind, set in a twilight rooftop terrace with string lights and city bokeh. Indian editorial fashion magazine aesthetic, 85mm portrait lens, gentle Dutch tilt for editorial energy, cool desaturated grade with warm skin tones, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "noor-bronze-lehenga-144",
+    "file": "/luxeloop-final30/noor-bronze-lehenga-144.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Lehenga",
+    "designer": "Vespera Couture",
+    "catalog_id": 144,
+    "color": "Bronze",
+    "color_palette": "bronze",
+    "color_family": "metallic",
+    "fabric": "Charmeuse Silk",
+    "mood": "statement-metallic",
+    "occasions": [
+      "resort",
+      "day-event",
+      "holiday"
+    ],
+    "model_card": {
+      "skin": "olive skin tone",
+      "hair": "tousled side braid over one shoulder"
+    },
+    "photo_recipe": {
+      "shot": "three-quarter portrait",
+      "pose": "glancing back over one shoulder in a side-profile turn",
+      "angle": "slight low angle for presence",
+      "lens": "135mm compressed background",
+      "grade": "rich saturated couture grade",
+      "setting": "a sunlit botanical glasshouse with dappled green light through the glass leaves"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, three-quarter portrait of an Indian woman with olive skin tone and tousled side braid over one shoulder, wearing a bronze charmeuse silk lehenga with clean tailoring and subtle detailing, glancing back over one shoulder in a side-profile turn, set in a sunlit botanical glasshouse with dappled green light through the glass leaves. Indian editorial fashion magazine aesthetic, 135mm compressed background lens, slight low angle for presence, rich saturated couture grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "dev-marigold-yellow-gown-145",
+    "file": "/luxeloop-final30/dev-marigold-yellow-gown-145.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Gown",
+    "designer": "Atelier 27",
+    "catalog_id": 145,
+    "color": "Marigold Yellow",
+    "color_palette": "marigold-yellow",
+    "color_family": "warm",
+    "fabric": "Chanderi Silk",
+    "mood": "festive-bold",
+    "occasions": [
+      "formal",
+      "day-event",
+      "work-event"
+    ],
+    "model_card": {
+      "skin": "wheatish-golden skin tone",
+      "hair": "sleek low bun with statement jhumka earrings"
+    },
+    "photo_recipe": {
+      "shot": "wide environmental fashion shot",
+      "pose": "adjusting a sleeve with both hands, gaze lowered to it",
+      "angle": "slight low angle for presence",
+      "lens": "50mm natural perspective",
+      "grade": "warm muted editorial color grade",
+      "setting": "a minimalist cream plaster studio with soft north-window light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, wide environmental fashion shot of an Indian woman with wheatish-golden skin tone and sleek low bun with statement jhumka earrings, wearing a marigold yellow chanderi silk gown with clean tailoring and subtle detailing, adjusting a sleeve with both hands, gaze lowered to it, set in a minimalist cream plaster studio with soft north-window light. Indian editorial fashion magazine aesthetic, 50mm natural perspective lens, slight low angle for presence, warm muted editorial color grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "riwaayat-terracotta-evening-maxi-146",
+    "file": "/luxeloop-final30/riwaayat-terracotta-evening-maxi-146.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Evening Maxi",
+    "designer": "House of Serein",
+    "catalog_id": 146,
+    "color": "Terracotta",
+    "color_palette": "terracotta",
+    "color_family": "warm",
+    "fabric": "Handloom Cotton Silk",
+    "mood": "festive-bold",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "work-event"
+    ],
+    "model_card": {
+      "skin": "deep-toned skin",
+      "hair": "natural curls worn loose"
+    },
+    "photo_recipe": {
+      "shot": "knee-up fashion frame",
+      "pose": "seated on a velvet sofa in a relaxed posture",
+      "angle": "subtle high angle",
+      "lens": "85mm portrait",
+      "grade": "rich saturated couture grade",
+      "setting": "a modern brutalist concrete gallery with shafts of skylight on raw concrete"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, knee-up fashion frame of an Indian woman with deep-toned skin and natural curls worn loose, wearing a terracotta handloom cotton silk evening maxi with clean tailoring and subtle detailing, seated on a velvet sofa in a relaxed posture, set in a modern brutalist concrete gallery with shafts of skylight on raw concrete. Indian editorial fashion magazine aesthetic, 85mm portrait lens, subtle high angle, rich saturated couture grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "aarohi-antique-gold-sculpted-midi-dress-147",
+    "file": "/luxeloop-final30/aarohi-antique-gold-sculpted-midi-dress-147.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Sculpted Midi Dress",
+    "designer": "Maison Arjun",
+    "catalog_id": 147,
+    "color": "Antique Gold",
+    "color_palette": "antique-gold",
+    "color_family": "metallic",
+    "fabric": "Tissue Silk",
+    "mood": "statement-metallic",
+    "occasions": [
+      "wedding-guest",
+      "reception",
+      "gala"
+    ],
+    "model_card": {
+      "skin": "deep dusky skin tone",
+      "hair": "shoulder-length wavy bob"
+    },
+    "photo_recipe": {
+      "shot": "waist-up detail shot foregrounding the embroidery and tailoring",
+      "pose": "seated on stone steps with elbows resting on knees",
+      "angle": "eye-level camera",
+      "lens": "135mm compressed background",
+      "grade": "soft film-emulsion grain",
+      "setting": "a marble pavilion beside a lotus pool at golden hour"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, waist-up detail shot foregrounding the embroidery and tailoring of an Indian woman with deep dusky skin tone and shoulder-length wavy bob, wearing an antique gold tissue silk sculpted midi dress with clean tailoring and subtle detailing, seated on stone steps with elbows resting on knees, set in a marble pavilion beside a lotus pool at golden hour. Indian editorial fashion magazine aesthetic, 135mm compressed background lens, eye-level camera, soft film-emulsion grain, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "aabha-coral-pink-pre-draped-sari-gown-148",
+    "file": "/luxeloop-final30/aabha-coral-pink-pre-draped-sari-gown-148.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Pre-draped Sari Gown",
+    "designer": "Aaraya Studio",
+    "catalog_id": 148,
+    "color": "Coral Pink",
+    "color_palette": "coral-pink",
+    "color_family": "warm",
+    "fabric": "Georgette",
+    "mood": "festive-bold",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "work-event"
+    ],
+    "model_card": {
+      "skin": "wheatish-golden skin tone",
+      "hair": "sleek low bun with statement jhumka earrings"
+    },
+    "photo_recipe": {
+      "shot": "wide environmental fashion shot",
+      "pose": "glancing back over one shoulder in a side-profile turn",
+      "angle": "gentle Dutch tilt for editorial energy",
+      "lens": "35mm environmental",
+      "grade": "high-contrast editorial grade",
+      "setting": "a modern brutalist concrete gallery with shafts of skylight on raw concrete"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, wide environmental fashion shot of an Indian woman with wheatish-golden skin tone and sleek low bun with statement jhumka earrings, wearing a coral pink georgette pre-draped sari gown with clean tailoring and subtle detailing, glancing back over one shoulder in a side-profile turn, set in a modern brutalist concrete gallery with shafts of skylight on raw concrete. Indian editorial fashion magazine aesthetic, 35mm environmental lens, gentle Dutch tilt for editorial energy, high-contrast editorial grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "zoya-powder-blue-paneled-sharara-set-149",
+    "file": "/luxeloop-final30/zoya-powder-blue-paneled-sharara-set-149.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Paneled Sharara Set",
+    "designer": "Aaraya Studio",
+    "catalog_id": 149,
+    "color": "Powder Blue",
+    "color_palette": "powder-blue",
+    "color_family": "airy",
+    "fabric": "Organza",
+    "mood": "soft-minimal",
+    "occasions": [
+      "cocktail",
+      "reception",
+      "birthday"
+    ],
+    "model_card": {
+      "skin": "olive skin tone",
+      "hair": "tousled side braid over one shoulder"
+    },
+    "photo_recipe": {
+      "shot": "three-quarter portrait",
+      "pose": "adjusting a sleeve with both hands, gaze lowered to it",
+      "angle": "subtle high angle",
+      "lens": "135mm compressed background",
+      "grade": "cool desaturated grade with warm skin tones",
+      "setting": "a twilight rooftop terrace with string lights and city bokeh"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, three-quarter portrait of an Indian woman with olive skin tone and tousled side braid over one shoulder, wearing a powder blue organza paneled sharara set with clean tailoring and subtle detailing, adjusting a sleeve with both hands, gaze lowered to it, set in a twilight rooftop terrace with string lights and city bokeh. Indian editorial fashion magazine aesthetic, 135mm compressed background lens, subtle high angle, cool desaturated grade with warm skin tones, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "mirza-dusty-rose-cape-gown-150",
+    "file": "/luxeloop-final30/mirza-dusty-rose-cape-gown-150.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Cape Gown",
+    "designer": "Ruhani Atelier",
+    "catalog_id": 150,
+    "color": "Dusty Rose",
+    "color_palette": "dusty-rose",
+    "color_family": "airy",
+    "fabric": "Satin Organza",
+    "mood": "soft-minimal",
+    "occasions": [
+      "formal",
+      "day-event",
+      "work-event"
+    ],
+    "model_card": {
+      "skin": "medium brown skin tone",
+      "hair": "braided updo woven with fresh flowers"
+    },
+    "photo_recipe": {
+      "shot": "full-body editorial frame",
+      "pose": "seated on a velvet sofa in a relaxed posture",
+      "angle": "slight low angle for presence",
+      "lens": "85mm portrait",
+      "grade": "warm muted editorial color grade",
+      "setting": "a minimalist cream plaster studio with soft north-window light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, full-body editorial frame of an Indian woman with medium brown skin tone and braided updo woven with fresh flowers, wearing a dusty rose satin organza cape gown with clean tailoring and subtle detailing, seated on a velvet sofa in a relaxed posture, set in a minimalist cream plaster studio with soft north-window light. Indian editorial fashion magazine aesthetic, 85mm portrait lens, slight low angle for presence, warm muted editorial color grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "gul-vermilion-red-anarkali-set-151",
+    "file": "/luxeloop-final30/gul-vermilion-red-anarkali-set-151.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Anarkali Set",
+    "designer": "Maison Arjun",
+    "catalog_id": 151,
+    "color": "Vermilion Red",
+    "color_palette": "vermilion-red",
+    "color_family": "warm",
+    "fabric": "Raw Silk",
+    "mood": "festive-bold",
+    "occasions": [
+      "festive",
+      "wedding-guest",
+      "family-celebration"
+    ],
+    "model_card": {
+      "skin": "deep dusky skin tone",
+      "hair": "shoulder-length wavy bob"
+    },
+    "photo_recipe": {
+      "shot": "knee-up fashion frame",
+      "pose": "walking mid-stride so the fabric flares behind",
+      "angle": "eye-level camera",
+      "lens": "35mm environmental",
+      "grade": "cool desaturated grade with warm skin tones",
+      "setting": "a lush monsoon courtyard garden with rain-wet foliage in moody overcast light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, knee-up fashion frame of an Indian woman with deep dusky skin tone and shoulder-length wavy bob, wearing a vermilion red raw silk anarkali set with clean tailoring and subtle detailing, walking mid-stride so the fabric flares behind, set in a lush monsoon courtyard garden with rain-wet foliage in moody overcast light. Indian editorial fashion magazine aesthetic, 35mm environmental lens, eye-level camera, cool desaturated grade with warm skin tones, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "mehr-silver-grey-cocktail-dress-152",
+    "file": "/luxeloop-final30/mehr-silver-grey-cocktail-dress-152.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Cocktail Dress",
+    "designer": "Kaushik & Co.",
+    "catalog_id": 152,
+    "color": "Silver-Grey",
+    "color_palette": "silver-grey",
+    "color_family": "metallic",
+    "fabric": "Tissue Silk",
+    "mood": "statement-metallic",
+    "occasions": [
+      "resort",
+      "day-event",
+      "holiday"
+    ],
+    "model_card": {
+      "skin": "deep-toned skin",
+      "hair": "natural curls worn loose"
+    },
+    "photo_recipe": {
+      "shot": "waist-up detail shot foregrounding the embroidery and tailoring",
+      "pose": "standing in contrapposto with one hand on the hip",
+      "angle": "gentle Dutch tilt for editorial energy",
+      "lens": "50mm natural perspective",
+      "grade": "soft film-emulsion grain",
+      "setting": "a sunlit botanical glasshouse with dappled green light through the glass leaves"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, waist-up detail shot foregrounding the embroidery and tailoring of an Indian woman with deep-toned skin and natural curls worn loose, wearing a silver-grey tissue silk cocktail dress with clean tailoring and subtle detailing, standing in contrapposto with one hand on the hip, set in a sunlit botanical glasshouse with dappled green light through the glass leaves. Indian editorial fashion magazine aesthetic, 50mm natural perspective lens, gentle Dutch tilt for editorial energy, soft film-emulsion grain, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "sufi-lavender-resort-co-ord-153",
+    "file": "/luxeloop-final30/sufi-lavender-resort-co-ord-153.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Resort Co-ord",
+    "designer": "Nila House",
+    "catalog_id": 153,
+    "color": "Lavender",
+    "color_palette": "lavender",
+    "color_family": "airy",
+    "fabric": "Tulle",
+    "mood": "soft-minimal",
+    "occasions": [
+      "festive",
+      "wedding-guest",
+      "family-celebration"
+    ],
+    "model_card": {
+      "skin": "medium brown skin tone",
+      "hair": "braided updo woven with fresh flowers"
+    },
+    "photo_recipe": {
+      "shot": "wide environmental fashion shot",
+      "pose": "adjusting a sleeve with both hands, gaze lowered to it",
+      "angle": "eye-level camera",
+      "lens": "85mm portrait",
+      "grade": "high-contrast editorial grade",
+      "setting": "a lush monsoon courtyard garden with rain-wet foliage in moody overcast light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, wide environmental fashion shot of an Indian woman with medium brown skin tone and braided updo woven with fresh flowers, wearing a lavender tulle resort co-ord with clean tailoring and subtle detailing, adjusting a sleeve with both hands, gaze lowered to it, set in a lush monsoon courtyard garden with rain-wet foliage in moody overcast light. Indian editorial fashion magazine aesthetic, 85mm portrait lens, eye-level camera, high-contrast editorial grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "saanjh-gunmetal-grey-tunic-and-wide-leg-set-154",
+    "file": "/luxeloop-final30/saanjh-gunmetal-grey-tunic-and-wide-leg-set-154.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Tunic and Wide-Leg Set",
+    "designer": "Atelier 27",
+    "catalog_id": 154,
+    "color": "Gunmetal Grey",
+    "color_palette": "gunmetal-grey",
+    "color_family": "metallic",
+    "fabric": "Italian Wool",
+    "mood": "statement-metallic",
+    "occasions": [
+      "formal",
+      "day-event",
+      "work-event"
+    ],
+    "model_card": {
+      "skin": "olive skin tone",
+      "hair": "tousled side braid over one shoulder"
+    },
+    "photo_recipe": {
+      "shot": "full-body editorial frame",
+      "pose": "seated on stone steps with elbows resting on knees",
+      "angle": "slight low angle for presence",
+      "lens": "50mm natural perspective",
+      "grade": "warm muted editorial color grade",
+      "setting": "a minimalist cream plaster studio with soft north-window light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, full-body editorial frame of an Indian woman with olive skin tone and tousled side braid over one shoulder, wearing a gunmetal grey italian wool tunic and wide-leg set with clean tailoring and subtle detailing, seated on stone steps with elbows resting on knees, set in a minimalist cream plaster studio with soft north-window light. Indian editorial fashion magazine aesthetic, 50mm natural perspective lens, slight low angle for presence, warm muted editorial color grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "iyla-peach-blossom-embroidered-sharara-155",
+    "file": "/luxeloop-final30/iyla-peach-blossom-embroidered-sharara-155.png",
+    "size": "864x1152",
+    "gender": "women",
+    "garment": "Embroidered Sharara",
+    "designer": "Vespera Couture",
+    "catalog_id": 155,
+    "color": "Peach Blossom",
+    "color_palette": "peach-blossom",
+    "color_family": "airy",
+    "fabric": "Crepe",
+    "mood": "soft-minimal",
+    "occasions": [
+      "resort",
+      "day-event",
+      "holiday"
+    ],
+    "model_card": {
+      "skin": "wheatish-golden skin tone",
+      "hair": "sleek low bun with statement jhumka earrings"
+    },
+    "photo_recipe": {
+      "shot": "three-quarter portrait",
+      "pose": "walking mid-stride so the fabric flares behind",
+      "angle": "gentle Dutch tilt for editorial energy",
+      "lens": "35mm environmental",
+      "grade": "rich saturated couture grade",
+      "setting": "a sunlit botanical glasshouse with dappled green light through the glass leaves"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, three-quarter portrait of an Indian woman with wheatish-golden skin tone and sleek low bun with statement jhumka earrings, wearing a peach blossom crepe embroidered sharara with clean tailoring and subtle detailing, walking mid-stride so the fabric flares behind, set in a sunlit botanical glasshouse with dappled green light through the glass leaves. Indian editorial fashion magazine aesthetic, 35mm environmental lens, gentle Dutch tilt for editorial energy, rich saturated couture grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "gul-antique-gold-bandhgala-156",
+    "file": "/luxeloop-final30/gul-antique-gold-bandhgala-156.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Bandhgala",
+    "designer": "House of Serein",
+    "catalog_id": 156,
+    "color": "Antique Gold",
+    "color_palette": "antique-gold",
+    "color_family": "metallic",
+    "fabric": "Tissue Silk",
+    "mood": "statement-metallic",
+    "occasions": [
+      "wedding-guest",
+      "reception",
+      "gala"
+    ],
+    "model_card": {
+      "skin": "deep dusky skin tone",
+      "hair": "buzzed crop with a clean-shaven boyish look"
+    },
+    "photo_recipe": {
+      "shot": "three-quarter portrait",
+      "pose": "glancing back over one shoulder in a side-profile turn",
+      "angle": "subtle high angle",
+      "lens": "135mm compressed background",
+      "grade": "cool desaturated grade with warm skin tones",
+      "setting": "a marble pavilion beside a lotus pool at golden hour"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, three-quarter portrait of an Indian man with deep dusky skin tone and buzzed crop with a clean-shaven boyish look, wearing an antique gold tissue silk bandhgala with clean tailoring and subtle detailing, glancing back over one shoulder in a side-profile turn, set in a marble pavilion beside a lotus pool at golden hour. Indian editorial fashion magazine aesthetic, 135mm compressed background lens, subtle high angle, cool desaturated grade with warm skin tones, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "samaira-dusty-rose-resort-co-ord-157",
+    "file": "/luxeloop-final30/samaira-dusty-rose-resort-co-ord-157.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Resort Co-ord",
+    "designer": "Ruhani Atelier",
+    "catalog_id": 157,
+    "color": "Dusty Rose",
+    "color_palette": "dusty-rose",
+    "color_family": "airy",
+    "fabric": "Satin Organza",
+    "mood": "soft-minimal",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "work-event"
+    ],
+    "model_card": {
+      "skin": "weathered fair skin",
+      "hair": "salt-and-pepper hair as a mature model in his early fifties"
+    },
+    "photo_recipe": {
+      "shot": "wide environmental fashion shot",
+      "pose": "seated on a velvet sofa in a relaxed posture",
+      "angle": "gentle Dutch tilt for editorial energy",
+      "lens": "35mm environmental",
+      "grade": "soft film-emulsion grain",
+      "setting": "a modern brutalist concrete gallery with shafts of skylight on raw concrete"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, wide environmental fashion shot of an Indian man with weathered fair skin and salt-and-pepper hair as a mature model in his early fifties, wearing a dusty rose satin organza resort co-ord with clean tailoring and subtle detailing, seated on a velvet sofa in a relaxed posture, set in a modern brutalist concrete gallery with shafts of skylight on raw concrete. Indian editorial fashion magazine aesthetic, 35mm environmental lens, gentle Dutch tilt for editorial energy, soft film-emulsion grain, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "noor-crisp-white-silver-dinner-suit-158",
+    "file": "/luxeloop-final30/noor-crisp-white-silver-dinner-suit-158.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Dinner Suit",
+    "designer": "Kaushik & Co.",
+    "catalog_id": 158,
+    "color": "Crisp White",
+    "color_palette": "crisp-white-silver",
+    "color_family": "airy",
+    "fabric": "Italian Wool",
+    "mood": "soft-minimal",
+    "occasions": [
+      "cocktail",
+      "reception",
+      "birthday"
+    ],
+    "model_card": {
+      "skin": "medium skin tone",
+      "hair": "clean-shaven editorial look with a sharp jawline"
+    },
+    "photo_recipe": {
+      "shot": "full-body editorial frame",
+      "pose": "standing in contrapposto with one hand on the hip",
+      "angle": "eye-level camera",
+      "lens": "85mm portrait",
+      "grade": "warm muted editorial color grade",
+      "setting": "a twilight rooftop terrace with string lights and city bokeh"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, full-body editorial frame of an Indian man with medium skin tone and clean-shaven editorial look with a sharp jawline, wearing a crisp white italian wool dinner suit with clean tailoring and subtle detailing, standing in contrapposto with one hand on the hip, set in a twilight rooftop terrace with string lights and city bokeh. Indian editorial fashion magazine aesthetic, 85mm portrait lens, eye-level camera, warm muted editorial color grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "vihaan-powder-blue-tuxedo-159",
+    "file": "/luxeloop-final30/vihaan-powder-blue-tuxedo-159.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Tuxedo",
+    "designer": "Vespera Couture",
+    "catalog_id": 159,
+    "color": "Powder Blue",
+    "color_palette": "powder-blue",
+    "color_family": "airy",
+    "fabric": "Italian Wool",
+    "mood": "soft-minimal",
+    "occasions": [
+      "wedding-guest",
+      "reception",
+      "gala"
+    ],
+    "model_card": {
+      "skin": "fair skin tone",
+      "hair": "longer wavy hair swept back with light stubble"
+    },
+    "photo_recipe": {
+      "shot": "knee-up fashion frame",
+      "pose": "adjusting a sleeve with both hands, gaze lowered to it",
+      "angle": "slight low angle for presence",
+      "lens": "50mm natural perspective",
+      "grade": "high-contrast editorial grade",
+      "setting": "a marble pavilion beside a lotus pool at golden hour"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, knee-up fashion frame of an Indian man with fair skin tone and longer wavy hair swept back with light stubble, wearing a powder blue italian wool tuxedo with clean tailoring and subtle detailing, adjusting a sleeve with both hands, gaze lowered to it, set in a marble pavilion beside a lotus pool at golden hour. Indian editorial fashion magazine aesthetic, 50mm natural perspective lens, slight low angle for presence, high-contrast editorial grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "tara-marigold-yellow-safari-suit-160",
+    "file": "/luxeloop-final30/tara-marigold-yellow-safari-suit-160.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Safari Suit",
+    "designer": "Maison Arjun",
+    "catalog_id": 160,
+    "color": "Marigold Yellow",
+    "color_palette": "marigold-yellow",
+    "color_family": "warm",
+    "fabric": "Chanderi Silk",
+    "mood": "festive-bold",
+    "occasions": [
+      "resort",
+      "day-event",
+      "holiday"
+    ],
+    "model_card": {
+      "skin": "medium brown skin tone",
+      "hair": "rectangular glasses with a neat short beard"
+    },
+    "photo_recipe": {
+      "shot": "waist-up detail shot foregrounding the embroidery and tailoring",
+      "pose": "seated on stone steps with elbows resting on knees",
+      "angle": "subtle high angle",
+      "lens": "135mm compressed background",
+      "grade": "rich saturated couture grade",
+      "setting": "a sunlit botanical glasshouse with dappled green light through the glass leaves"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, waist-up detail shot foregrounding the embroidery and tailoring of an Indian man with medium brown skin tone and rectangular glasses with a neat short beard, wearing a marigold yellow chanderi silk safari suit with clean tailoring and subtle detailing, seated on stone steps with elbows resting on knees, set in a sunlit botanical glasshouse with dappled green light through the glass leaves. Indian editorial fashion magazine aesthetic, 135mm compressed background lens, subtle high angle, rich saturated couture grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "zar-vermilion-red-nehru-jacket-set-161",
+    "file": "/luxeloop-final30/zar-vermilion-red-nehru-jacket-set-161.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Nehru Jacket Set",
+    "designer": "House of Serein",
+    "catalog_id": 161,
+    "color": "Vermilion Red",
+    "color_palette": "vermilion-red",
+    "color_family": "warm",
+    "fabric": "Raw Silk",
+    "mood": "festive-bold",
+    "occasions": [
+      "formal",
+      "day-event",
+      "work-event"
+    ],
+    "model_card": {
+      "skin": "medium brown skin tone",
+      "hair": "rectangular glasses with a neat short beard"
+    },
+    "photo_recipe": {
+      "shot": "waist-up detail shot foregrounding the embroidery and tailoring",
+      "pose": "walking mid-stride so the fabric flares behind",
+      "angle": "gentle Dutch tilt for editorial energy",
+      "lens": "35mm environmental",
+      "grade": "soft film-emulsion grain",
+      "setting": "a minimalist cream plaster studio with soft north-window light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, waist-up detail shot foregrounding the embroidery and tailoring of an Indian man with medium brown skin tone and rectangular glasses with a neat short beard, wearing a vermilion red raw silk nehru jacket set with clean tailoring and subtle detailing, walking mid-stride so the fabric flares behind, set in a minimalist cream plaster studio with soft north-window light. Indian editorial fashion magazine aesthetic, 35mm environmental lens, gentle Dutch tilt for editorial energy, soft film-emulsion grain, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "aks-burnt-orange-structured-blazer-162",
+    "file": "/luxeloop-final30/aks-burnt-orange-structured-blazer-162.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Structured Blazer",
+    "designer": "Aaraya Studio",
+    "catalog_id": 162,
+    "color": "Burnt Orange",
+    "color_palette": "burnt-orange",
+    "color_family": "warm",
+    "fabric": "Italian Wool",
+    "mood": "festive-bold",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "work-event"
+    ],
+    "model_card": {
+      "skin": "deep dusky skin tone",
+      "hair": "buzzed crop with a clean-shaven boyish look"
+    },
+    "photo_recipe": {
+      "shot": "full-body editorial frame",
+      "pose": "seated on a velvet sofa in a relaxed posture",
+      "angle": "subtle high angle",
+      "lens": "135mm compressed background",
+      "grade": "high-contrast editorial grade",
+      "setting": "a modern brutalist concrete gallery with shafts of skylight on raw concrete"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, full-body editorial frame of an Indian man with deep dusky skin tone and buzzed crop with a clean-shaven boyish look, wearing a burnt orange italian wool structured blazer with clean tailoring and subtle detailing, seated on a velvet sofa in a relaxed posture, set in a modern brutalist concrete gallery with shafts of skylight on raw concrete. Indian editorial fashion magazine aesthetic, 135mm compressed background lens, subtle high angle, high-contrast editorial grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "iyla-terracotta-sherwani-163",
+    "file": "/luxeloop-final30/iyla-terracotta-sherwani-163.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Sherwani",
+    "designer": "Atelier 27",
+    "catalog_id": 163,
+    "color": "Terracotta",
+    "color_palette": "terracotta",
+    "color_family": "warm",
+    "fabric": "Handloom Cotton Silk",
+    "mood": "festive-bold",
+    "occasions": [
+      "festive",
+      "wedding-guest",
+      "family-celebration"
+    ],
+    "model_card": {
+      "skin": "weathered fair skin",
+      "hair": "salt-and-pepper hair as a mature model in his early fifties"
+    },
+    "photo_recipe": {
+      "shot": "wide environmental fashion shot",
+      "pose": "standing in contrapposto with one hand on the hip",
+      "angle": "eye-level camera",
+      "lens": "85mm portrait",
+      "grade": "warm muted editorial color grade",
+      "setting": "a lush monsoon courtyard garden with rain-wet foliage in moody overcast light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, wide environmental fashion shot of an Indian man with weathered fair skin and salt-and-pepper hair as a mature model in his early fifties, wearing a terracotta handloom cotton silk sherwani with clean tailoring and subtle detailing, standing in contrapposto with one hand on the hip, set in a lush monsoon courtyard garden with rain-wet foliage in moody overcast light. Indian editorial fashion magazine aesthetic, 85mm portrait lens, eye-level camera, warm muted editorial color grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "sufi-bronze-formal-three-piece-164",
+    "file": "/luxeloop-final30/sufi-bronze-formal-three-piece-164.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Formal Three-Piece",
+    "designer": "Nila House",
+    "catalog_id": 164,
+    "color": "Bronze",
+    "color_palette": "bronze",
+    "color_family": "metallic",
+    "fabric": "Italian Wool",
+    "mood": "statement-metallic",
+    "occasions": [
+      "cocktail",
+      "reception",
+      "birthday"
+    ],
+    "model_card": {
+      "skin": "medium skin tone",
+      "hair": "clean-shaven editorial look with a sharp jawline"
+    },
+    "photo_recipe": {
+      "shot": "knee-up fashion frame",
+      "pose": "glancing back over one shoulder in a side-profile turn",
+      "angle": "slight low angle for presence",
+      "lens": "50mm natural perspective",
+      "grade": "rich saturated couture grade",
+      "setting": "a twilight rooftop terrace with string lights and city bokeh"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, knee-up fashion frame of an Indian man with medium skin tone and clean-shaven editorial look with a sharp jawline, wearing a bronze italian wool formal three-piece with clean tailoring and subtle detailing, glancing back over one shoulder in a side-profile turn, set in a twilight rooftop terrace with string lights and city bokeh. Indian editorial fashion magazine aesthetic, 50mm natural perspective lens, slight low angle for presence, rich saturated couture grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "shahi-mint-sage-panelled-bandhgala-165",
+    "file": "/luxeloop-final30/shahi-mint-sage-panelled-bandhgala-165.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Panelled Bandhgala",
+    "designer": "Maison Arjun",
+    "catalog_id": 165,
+    "color": "Mint Sage",
+    "color_palette": "mint-sage",
+    "color_family": "airy",
+    "fabric": "Linen Silk",
+    "mood": "soft-minimal",
+    "occasions": [
+      "wedding-guest",
+      "reception",
+      "gala"
+    ],
+    "model_card": {
+      "skin": "fair skin tone",
+      "hair": "longer wavy hair swept back with light stubble"
+    },
+    "photo_recipe": {
+      "shot": "three-quarter portrait",
+      "pose": "seated on stone steps with elbows resting on knees",
+      "angle": "subtle high angle",
+      "lens": "85mm portrait",
+      "grade": "cool desaturated grade with warm skin tones",
+      "setting": "a marble pavilion beside a lotus pool at golden hour"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, three-quarter portrait of an Indian man with fair skin tone and longer wavy hair swept back with light stubble, wearing a mint sage linen silk panelled bandhgala with clean tailoring and subtle detailing, seated on stone steps with elbows resting on knees, set in a marble pavilion beside a lotus pool at golden hour. Indian editorial fashion magazine aesthetic, 85mm portrait lens, subtle high angle, cool desaturated grade with warm skin tones, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "ayan-silver-grey-kurta-set-166",
+    "file": "/luxeloop-final30/ayan-silver-grey-kurta-set-166.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Kurta Set",
+    "designer": "Kaushik & Co.",
+    "catalog_id": 166,
+    "color": "Silver-Grey",
+    "color_palette": "silver-grey",
+    "color_family": "metallic",
+    "fabric": "Tissue Silk",
+    "mood": "statement-metallic",
+    "occasions": [
+      "formal",
+      "day-event",
+      "work-event"
+    ],
+    "model_card": {
+      "skin": "weathered fair skin",
+      "hair": "salt-and-pepper hair as a mature model in his early fifties"
+    },
+    "photo_recipe": {
+      "shot": "wide environmental fashion shot",
+      "pose": "seated on a velvet sofa in a relaxed posture",
+      "angle": "gentle Dutch tilt for editorial energy",
+      "lens": "35mm environmental",
+      "grade": "rich saturated couture grade",
+      "setting": "a minimalist cream plaster studio with soft north-window light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, wide environmental fashion shot of an Indian man with weathered fair skin and salt-and-pepper hair as a mature model in his early fifties, wearing a silver-grey tissue silk kurta set with clean tailoring and subtle detailing, seated on a velvet sofa in a relaxed posture, set in a minimalist cream plaster studio with soft north-window light. Indian editorial fashion magazine aesthetic, 35mm environmental lens, gentle Dutch tilt for editorial energy, rich saturated couture grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "mehr-peach-blossom-silk-kurta-with-churidar-167",
+    "file": "/luxeloop-final30/mehr-peach-blossom-silk-kurta-with-churidar-167.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Silk Kurta with Churidar",
+    "designer": "Aaraya Studio",
+    "catalog_id": 167,
+    "color": "Peach Blossom",
+    "color_palette": "peach-blossom",
+    "color_family": "airy",
+    "fabric": "Crepe",
+    "mood": "soft-minimal",
+    "occasions": [
+      "festive",
+      "wedding-guest",
+      "family-celebration"
+    ],
+    "model_card": {
+      "skin": "medium brown skin tone",
+      "hair": "rectangular glasses with a neat short beard"
+    },
+    "photo_recipe": {
+      "shot": "full-body editorial frame",
+      "pose": "glancing back over one shoulder in a side-profile turn",
+      "angle": "eye-level camera",
+      "lens": "50mm natural perspective",
+      "grade": "soft film-emulsion grain",
+      "setting": "a lush monsoon courtyard garden with rain-wet foliage in moody overcast light"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, full-body editorial frame of an Indian man with medium brown skin tone and rectangular glasses with a neat short beard, wearing a peach blossom crepe silk kurta with churidar with clean tailoring and subtle detailing, glancing back over one shoulder in a side-profile turn, set in a lush monsoon courtyard garden with rain-wet foliage in moody overcast light. Indian editorial fashion magazine aesthetic, 50mm natural perspective lens, eye-level camera, soft film-emulsion grain, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "aabha-lavender-achkan-168",
+    "file": "/luxeloop-final30/aabha-lavender-achkan-168.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Achkan",
+    "designer": "Vespera Couture",
+    "catalog_id": 168,
+    "color": "Lavender",
+    "color_palette": "lavender",
+    "color_family": "airy",
+    "fabric": "Tulle",
+    "mood": "soft-minimal",
+    "occasions": [
+      "resort",
+      "day-event",
+      "holiday"
+    ],
+    "model_card": {
+      "skin": "medium skin tone",
+      "hair": "clean-shaven editorial look with a sharp jawline"
+    },
+    "photo_recipe": {
+      "shot": "knee-up fashion frame",
+      "pose": "standing in contrapposto with one hand on the hip",
+      "angle": "slight low angle for presence",
+      "lens": "135mm compressed background",
+      "grade": "cool desaturated grade with warm skin tones",
+      "setting": "a sunlit botanical glasshouse with dappled green light through the glass leaves"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, knee-up fashion frame of an Indian man with medium skin tone and clean-shaven editorial look with a sharp jawline, wearing a lavender tulle achkan with clean tailoring and subtle detailing, standing in contrapposto with one hand on the hip, set in a sunlit botanical glasshouse with dappled green light through the glass leaves. Indian editorial fashion magazine aesthetic, 135mm compressed background lens, slight low angle for presence, cool desaturated grade with warm skin tones, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "mirza-gunmetal-grey-tailored-suit-169",
+    "file": "/luxeloop-final30/mirza-gunmetal-grey-tailored-suit-169.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Tailored Suit",
+    "designer": "Ruhani Atelier",
+    "catalog_id": 169,
+    "color": "Gunmetal Grey",
+    "color_palette": "gunmetal-grey",
+    "color_family": "metallic",
+    "fabric": "Italian Wool",
+    "mood": "statement-metallic",
+    "occasions": [
+      "cocktail",
+      "reception",
+      "birthday"
+    ],
+    "model_card": {
+      "skin": "deep dusky skin tone",
+      "hair": "buzzed crop with a clean-shaven boyish look"
+    },
+    "photo_recipe": {
+      "shot": "waist-up detail shot foregrounding the embroidery and tailoring",
+      "pose": "adjusting a sleeve with both hands, gaze lowered to it",
+      "angle": "eye-level camera",
+      "lens": "85mm portrait",
+      "grade": "high-contrast editorial grade",
+      "setting": "a twilight rooftop terrace with string lights and city bokeh"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, waist-up detail shot foregrounding the embroidery and tailoring of an Indian man with deep dusky skin tone and buzzed crop with a clean-shaven boyish look, wearing a gunmetal grey italian wool tailored suit with clean tailoring and subtle detailing, adjusting a sleeve with both hands, gaze lowered to it, set in a twilight rooftop terrace with string lights and city bokeh. Indian editorial fashion magazine aesthetic, 85mm portrait lens, eye-level camera, high-contrast editorial grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  },
+  {
+    "slug": "nazaakat-coral-pink-velvet-dinner-jacket-170",
+    "file": "/luxeloop-final30/nazaakat-coral-pink-velvet-dinner-jacket-170.png",
+    "size": "864x1152",
+    "gender": "men",
+    "garment": "Velvet Dinner Jacket",
+    "designer": "Atelier 27",
+    "catalog_id": 170,
+    "color": "Coral Pink",
+    "color_palette": "coral-pink",
+    "color_family": "warm",
+    "fabric": "Velvet",
+    "mood": "festive-bold",
+    "occasions": [
+      "formal",
+      "cocktail",
+      "work-event"
+    ],
+    "model_card": {
+      "skin": "fair skin tone",
+      "hair": "longer wavy hair swept back with light stubble"
+    },
+    "photo_recipe": {
+      "shot": "three-quarter portrait",
+      "pose": "walking mid-stride so the fabric flares behind",
+      "angle": "slight low angle for presence",
+      "lens": "35mm environmental",
+      "grade": "warm muted editorial color grade",
+      "setting": "a modern brutalist concrete gallery with shafts of skylight on raw concrete"
+    },
+    "prompt": "Editorial luxury fashion lookbook photograph, three-quarter portrait of an Indian man with fair skin tone and longer wavy hair swept back with light stubble, wearing a coral pink velvet velvet dinner jacket with clean tailoring and subtle detailing, walking mid-stride so the fabric flares behind, set in a modern brutalist concrete gallery with shafts of skylight on raw concrete. Indian editorial fashion magazine aesthetic, 35mm environmental lens, slight low angle for presence, warm muted editorial color grade, photorealistic, 3:4 framing. Pure photograph only: no text, no masthead, no logo, no watermark, no captions, no magazine cover elements.",
+    "set": "final30"
+  }
+]

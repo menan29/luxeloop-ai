@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "slug": "aabha-coral-pink-pre-draped-sari-gown",
+    "image": "/images/outfits/aabha-coral-pink-pre-draped-sari-gown.jpg"
+  },
+  {
+    "id": 2,
+    "slug": "aabha-lavender-achkan",
+    "image": "/images/outfits/aabha-lavender-achkan.jpg"
+  },
+  {
+    "id": 3,
+    "slug": "aarohi-antique-gold-sculpted-midi-dress",
+    "image": "/images/outfits/aarohi-antique-gold-sculpted-midi-dress.jpg"
+  },
+  {
+    "id": 4,
+    "slug": "aarohi-champagne-gown",
+    "image": "/images/outfits/aarohi-champagne-gown.jpg"
+  },
+  {
+    "id": 5,
+    "slug": "aks-burgundy-cocktail-dress",
+    "image": "/images/outfits/aks-burgundy-cocktail-dress.jpg"
+  },
+  {
+    "id": 6,
+    "slug": "aks-burnt-orange-structured-blazer",
+    "image": "/images/outfits/aks-burnt-orange-structured-blazer.jpg"
+  },
+  {
+    "id": 7,
+    "slug": "ayan-cobalt-blue-cocktail-dress",
+    "image": "/images/outfits/ayan-cobalt-blue-cocktail-dress.jpg"
+  },
+  {
+    "id": 8,
+    "slug": "ayan-cobalt-blue-formal-three-piece",
+    "image": "/images/outfits/ayan-cobalt-blue-formal-three-piece.jpg"
+  },
+  {
+    "id": 9,
+    "slug": "ayan-crisp-white-silver-tailored-suit",
+    "image": "/images/outfits/ayan-crisp-white-silver-tailored-suit.jpg"
+  },
+  {
+    "id": 10,
+    "slug": "ayan-emerald-bandhgala",
+    "image": "/images/outfits/ayan-emerald-bandhgala.jpg"
+  },
+  {
+    "id": 11,
+    "slug": "ayan-emerald-resort-co-ord",
+    "image": "/images/outfits/ayan-emerald-resort-co-ord.jpg"
+  },
+  {
+    "id": 12,
+    "slug": "ayan-emerald-silk-sari",
+    "image": "/images/outfits/ayan-emerald-silk-sari.jpg"
+  },
+  {
+    "id": 13,
+    "slug": "ayan-emerald-tailored-suit",
+    "image": "/images/outfits/ayan-emerald-tailored-suit.jpg"
+  },
+  {
+    "id": 14,
+    "slug": "ayan-pearl-silver-gown",
+    "image": "/images/outfits/ayan-pearl-silver-gown.jpg"
+  },
+  {
+    "id": 15,
+    "slug": "ayan-pearl-silver-tailored-suit",
+    "image": "/images/outfits/ayan-pearl-silver-tailored-suit.jpg"
+  },
+  {
+    "id": 16,
+    "slug": "ayan-silver-grey-kurta-set",
+    "image": "/images/outfits/ayan-silver-grey-kurta-set.jpg"
+  },
+  {
+    "id": 17,
+    "slug": "black-tuxedo",
+    "image": "/images/outfits/black-tuxedo.png"
+  },
+  {
+    "id": 18,
+    "slug": "blush-pearl-anarkali",
+    "image": "/images/outfits/blush-pearl-anarkali.png"
+  },
+  {
+    "id": 19,
+    "slug": "burgundy-velvet-gown",
+    "image": "/images/outfits/burgundy-velvet-gown.png"
+  },
+  {
+    "id": 20,
+    "slug": "champagne-column-gown",
+    "image": "/images/outfits/champagne-column-gown.png"
+  },
+  {
+    "id": 21,
+    "slug": "champagne-tulle-sequin-gown",
+    "image": "/images/outfits/champagne-tulle-sequin-gown.png"
+  },
+  {
+    "id": 22,
+    "slug": "cobalt-chanderi-sari",
+    "image": "/images/outfits/cobalt-chanderi-sari.png"
+  },
+  {
+    "id": 23,
+    "slug": "cocktail-dress",
+    "image": "/images/outfits/cocktail-dress.png"
+  },
+  {
+    "id": 24,
+    "slug": "dev-cobalt-blue-anarkali-set",
+    "image": "/images/outfits/dev-cobalt-blue-anarkali-set.jpg"
+  },
+  {
+    "id": 25,
+    "slug": "dev-emerald-structured-blazer",
+    "image": "/images/outfits/dev-emerald-structured-blazer.jpg"
+  },
+  {
+    "id": 26,
+    "slug": "dev-marigold-yellow-gown",
+    "image": "/images/outfits/dev-marigold-yellow-gown.jpg"
+  },
+  {
+    "id": 27,
+    "slug": "emerald-sari",
+    "image": "/images/outfits/emerald-sari.png"
+  },
+  {
+    "id": 28,
+    "slug": "emerald-velvet-bandhgala-men",
+    "image": "/images/outfits/emerald-velvet-bandhgala-men.png"
+  },
+  {
+    "id": 29,
+    "slug": "gul-antique-gold-bandhgala",
+    "image": "/images/outfits/gul-antique-gold-bandhgala.jpg"
+  },
+  {
+    "id": 30,
+    "slug": "gul-sage-green-lehenga",
+    "image": "/images/outfits/gul-sage-green-lehenga.jpg"
+  },
+  {
+    "id": 31,
+    "slug": "gul-vermilion-red-anarkali-set",
+    "image": "/images/outfits/gul-vermilion-red-anarkali-set.jpg"
+  },
+  {
+    "id": 32,
+    "slug": "hero-fashion",
+    "image": "/images/outfits/hero-fashion.png"
+  },
+  {
+    "id": 33,
+    "slug": "ivory-gold-sherwani",
+    "image": "/images/outfits/ivory-gold-sherwani.png"
+  },
+  {
+    "id": 34,
+    "slug": "ivory-lehenga",
+    "image": "/images/outfits/ivory-lehenga.png"
+  },
+  {
+    "id": 35,
+    "slug": "iyla-peach-blossom-embroidered-sharara",
+    "image": "/images/outfits/iyla-peach-blossom-embroidered-sharara.jpg"
+  },
+  {
+    "id": 36,
+    "slug": "iyla-ruby-red-structured-blazer",
+    "image": "/images/outfits/iyla-ruby-red-structured-blazer.jpg"
+  },
+  {
+    "id": 37,
+    "slug": "iyla-terracotta-sherwani",
+    "image": "/images/outfits/iyla-terracotta-sherwani.jpg"
+  },
+  {
+    "id": 38,
+    "slug": "kayaan-ruby-red-tailored-suit",
+    "image": "/images/outfits/kayaan-ruby-red-tailored-suit.jpg"
+  },
+  {
+    "id": 39,
+    "slug": "lavender-tulle-gown",
+    "image": "/images/outfits/lavender-tulle-gown.png"
+  },
+  {
+    "id": 40,
+    "slug": "mehr-peach-blossom-silk-kurta-with-churidar",
+    "image": "/images/outfits/mehr-peach-blossom-silk-kurta-with-churidar.jpg"
+  },
+  {
+    "id": 41,
+    "slug": "mehr-sage-green-tailored-suit",
+    "image": "/images/outfits/mehr-sage-green-tailored-suit.jpg"
+  },
+  {
+    "id": 42,
+    "slug": "mehr-silver-grey-cocktail-dress",
+    "image": "/images/outfits/mehr-silver-grey-cocktail-dress.jpg"
+  },
+  {
+    "id": 43,
+    "slug": "midnight-wool-tailored-suit-men",
+    "image": "/images/outfits/midnight-wool-tailored-suit-men.png"
+  },
+  {
+    "id": 44,
+    "slug": "mirza-dusty-rose-cape-gown",
+    "image": "/images/outfits/mirza-dusty-rose-cape-gown.jpg"
+  },
+  {
+    "id": 45,
+    "slug": "mirza-gunmetal-grey-tailored-suit",
+    "image": "/images/outfits/mirza-gunmetal-grey-tailored-suit.jpg"
+  },
+  {
+    "id": 46,
+    "slug": "mirza-rose-gold-evening-maxi",
+    "image": "/images/outfits/mirza-rose-gold-evening-maxi.jpg"
+  },
+  {
+    "id": 47,
+    "slug": "mirza-rose-gold-structured-trench-coat",
+    "image": "/images/outfits/mirza-rose-gold-structured-trench-coat.jpg"
+  },
+  {
+    "id": 48,
+    "slug": "nazaakat-champagne-bandhgala",
+    "image": "/images/outfits/nazaakat-champagne-bandhgala.jpg"
+  },
+  {
+    "id": 49,
+    "slug": "nazaakat-coral-pink-velvet-dinner-jacket",
+    "image": "/images/outfits/nazaakat-coral-pink-velvet-dinner-jacket.jpg"
+  },
+  {
+    "id": 50,
+    "slug": "nazaakat-midnight-black-kurta-set",
+    "image": "/images/outfits/nazaakat-midnight-black-kurta-set.jpg"
+  },
+  {
+    "id": 51,
+    "slug": "nazaakat-midnight-black-lehenga",
+    "image": "/images/outfits/nazaakat-midnight-black-lehenga.jpg"
+  },
+  {
+    "id": 52,
+    "slug": "nazaakat-midnight-black-resort-co-ord",
+    "image": "/images/outfits/nazaakat-midnight-black-resort-co-ord.jpg"
+  },
+  {
+    "id": 53,
+    "slug": "nazaakat-midnight-black-sherwani",
+    "image": "/images/outfits/nazaakat-midnight-black-sherwani.jpg"
+  },
+  {
+    "id": 54,
+    "slug": "nazaakat-pearl-silver-luxury-knit-set",
+    "image": "/images/outfits/nazaakat-pearl-silver-luxury-knit-set.jpg"
+  },
+  {
+    "id": 55,
+    "slug": "nazaakat-plum-anarkali-set",
+    "image": "/images/outfits/nazaakat-plum-anarkali-set.jpg"
+  },
+  {
+    "id": 56,
+    "slug": "nazaakat-plum-tuxedo",
+    "image": "/images/outfits/nazaakat-plum-tuxedo.jpg"
+  },
+  {
+    "id": 57,
+    "slug": "nazaakat-sage-green-kurta-set",
+    "image": "/images/outfits/nazaakat-sage-green-kurta-set.jpg"
+  },
+  {
+    "id": 58,
+    "slug": "nazaakat-sage-green-sculpted-midi-dress",
+    "image": "/images/outfits/nazaakat-sage-green-sculpted-midi-dress.jpg"
+  },
+  {
+    "id": 59,
+    "slug": "noor-bronze-lehenga",
+    "image": "/images/outfits/noor-bronze-lehenga.jpg"
+  },
+  {
+    "id": 60,
+    "slug": "noor-burgundy-oversized-blazer",
+    "image": "/images/outfits/noor-burgundy-oversized-blazer.jpg"
+  },
+  {
+    "id": 61,
+    "slug": "noor-crisp-white-silver-dinner-suit",
+    "image": "/images/outfits/noor-crisp-white-silver-dinner-suit.jpg"
+  },
+  {
+    "id": 62,
+    "slug": "noor-ivory-kurta-set",
+    "image": "/images/outfits/noor-ivory-kurta-set.png"
+  },
+  {
+    "id": 63,
+    "slug": "noor-plum-resort-co-ord",
+    "image": "/images/outfits/noor-plum-resort-co-ord.jpg"
+  },
+  {
+    "id": 64,
+    "slug": "onyx-silk-kurta",
+    "image": "/images/outfits/onyx-silk-kurta.png"
+  },
+  {
+    "id": 65,
+    "slug": "pearl-georgette-evening-maxi",
+    "image": "/images/outfits/pearl-georgette-evening-maxi.png"
+  },
+  {
+    "id": 66,
+    "slug": "plum-matka-silk-sherwani",
+    "image": "/images/outfits/plum-matka-silk-sherwani.png"
+  },
+  {
+    "id": 67,
+    "slug": "riwaayat-champagne-oversized-blazer",
+    "image": "/images/outfits/riwaayat-champagne-oversized-blazer.jpg"
+  },
+  {
+    "id": 68,
+    "slug": "riwaayat-saffron-nehru-jacket-set",
+    "image": "/images/outfits/riwaayat-saffron-nehru-jacket-set.jpg"
+  },
+  {
+    "id": 69,
+    "slug": "riwaayat-terracotta-evening-maxi",
+    "image": "/images/outfits/riwaayat-terracotta-evening-maxi.jpg"
+  },
+  {
+    "id": 70,
+    "slug": "rose-gold-organza-sari",
+    "image": "/images/outfits/rose-gold-organza-sari.png"
+  },
+  {
+    "id": 71,
+    "slug": "rose-gold-satin-organza-sari",
+    "image": "/images/outfits/rose-gold-satin-organza-sari.png"
+  },
+  {
+    "id": 72,
+    "slug": "roshan-cobalt-blue-resort-co-ord",
+    "image": "/images/outfits/roshan-cobalt-blue-resort-co-ord.jpg"
+  },
+  {
+    "id": 73,
+    "slug": "roshan-mint-sage-kurta-set",
+    "image": "/images/outfits/roshan-mint-sage-kurta-set.jpg"
+  },
+  {
+    "id": 74,
+    "slug": "ruby-crepe-satin-cocktail-dress",
+    "image": "/images/outfits/ruby-crepe-satin-cocktail-dress.png"
+  },
+  {
+    "id": 75,
+    "slug": "saanjh-gunmetal-grey-tunic-and-wide-leg-set",
+    "image": "/images/outfits/saanjh-gunmetal-grey-tunic-and-wide-leg-set.jpg"
+  },
+  {
+    "id": 76,
+    "slug": "saffron-banarasi-sari",
+    "image": "/images/outfits/saffron-banarasi-sari.png"
+  },
+  {
+    "id": 77,
+    "slug": "saffron-handloom-kurta-set",
+    "image": "/images/outfits/saffron-handloom-kurta-set.png"
+  },
+  {
+    "id": 78,
+    "slug": "sage-linen-silk-resort-coord",
+    "image": "/images/outfits/sage-linen-silk-resort-coord.png"
+  },
+  {
+    "id": 79,
+    "slug": "samaira-dusty-rose-resort-co-ord",
+    "image": "/images/outfits/samaira-dusty-rose-resort-co-ord.jpg"
+  },
+  {
+    "id": 80,
+    "slug": "samaira-plum-structured-trench-coat",
+    "image": "/images/outfits/samaira-plum-structured-trench-coat.jpg"
+  },
+  {
+    "id": 81,
+    "slug": "samaira-saffron-cape-gown",
+    "image": "/images/outfits/samaira-saffron-cape-gown.jpg"
+  },
+  {
+    "id": 82,
+    "slug": "sapphire-velvet-bandhgala",
+    "image": "/images/outfits/sapphire-velvet-bandhgala.png"
+  },
+  {
+    "id": 83,
+    "slug": "shahi-burgundy-tailored-suit",
+    "image": "/images/outfits/shahi-burgundy-tailored-suit.jpg"
+  },
+  {
+    "id": 84,
+    "slug": "shahi-burnt-orange-silk-sari",
+    "image": "/images/outfits/shahi-burnt-orange-silk-sari.jpg"
+  },
+  {
+    "id": 85,
+    "slug": "shahi-mint-sage-panelled-bandhgala",
+    "image": "/images/outfits/shahi-mint-sage-panelled-bandhgala.jpg"
+  },
+  {
+    "id": 86,
+    "slug": "shahi-sage-green-anarkali-set",
+    "image": "/images/outfits/shahi-sage-green-anarkali-set.jpg"
+  },
+  {
+    "id": 87,
+    "slug": "sufi-bronze-formal-three-piece",
+    "image": "/images/outfits/sufi-bronze-formal-three-piece.jpg"
+  },
+  {
+    "id": 88,
+    "slug": "sufi-lavender-resort-co-ord",
+    "image": "/images/outfits/sufi-lavender-resort-co-ord.jpg"
+  },
+  {
+    "id": 89,
+    "slug": "sunehri-cobalt-blue-sherwani",
+    "image": "/images/outfits/sunehri-cobalt-blue-sherwani.jpg"
+  },
+  {
+    "id": 90,
+    "slug": "sunehri-ivory-gold-silk-sari",
+    "image": "/images/outfits/sunehri-ivory-gold-silk-sari.jpg"
+  },
+  {
+    "id": 91,
+    "slug": "tara-marigold-yellow-safari-suit",
+    "image": "/images/outfits/tara-marigold-yellow-safari-suit.jpg"
+  },
+  {
+    "id": 92,
+    "slug": "tara-pearl-silver-kurta-set",
+    "image": "/images/outfits/tara-pearl-silver-kurta-set.jpg"
+  },
+  {
+    "id": 93,
+    "slug": "vihaan-powder-blue-tuxedo",
+    "image": "/images/outfits/vihaan-powder-blue-tuxedo.jpg"
+  },
+  {
+    "id": 94,
+    "slug": "vihaan-ruby-red-embroidered-sharara",
+    "image": "/images/outfits/vihaan-ruby-red-embroidered-sharara.jpg"
+  },
+  {
+    "id": 95,
+    "slug": "zar-burgundy-embroidered-sharara",
+    "image": "/images/outfits/zar-burgundy-embroidered-sharara.jpg"
+  },
+  {
+    "id": 96,
+    "slug": "zar-ivory-gold-resort-co-ord",
+    "image": "/images/outfits/zar-ivory-gold-resort-co-ord.jpg"
+  },
+  {
+    "id": 97,
+    "slug": "zar-saffron-bandhgala",
+    "image": "/images/outfits/zar-saffron-bandhgala.jpg"
+  },
+  {
+    "id": 98,
+    "slug": "zar-vermilion-red-nehru-jacket-set",
+    "image": "/images/outfits/zar-vermilion-red-nehru-jacket-set.jpg"
+  },
+  {
+    "id": 99,
+    "slug": "zoya-plum-sculpted-midi-dress",
+    "image": "/images/outfits/zoya-plum-sculpted-midi-dress.jpg"
+  },
+  {
+    "id": 100,
+    "slug": "zoya-powder-blue-paneled-sharara-set",
+    "image": "/images/outfits/zoya-powder-blue-paneled-sharara-set.jpg"
+  }
+]

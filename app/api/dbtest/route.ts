@@ -1,7 +1,12 @@
 import { NextResponse } from "next/server";
 import { Pool } from "pg";
 
-const pool = new Pool({ connectionString: process.env.DATABASE_URL });
+const pool = new Pool({
+  connectionString: process.env.DATABASE_URL,
+  connectionTimeoutMillis: 3000,
+  query_timeout: 3000,
+  idleTimeoutMillis: 1000,
+});
 
 export async function GET() {
   try {
