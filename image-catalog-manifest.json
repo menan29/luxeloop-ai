@@ -498,5 +498,10 @@
     "id": 100,
     "slug": "zoya-powder-blue-paneled-sharara-set",
     "image": "/images/outfits/zoya-powder-blue-paneled-sharara-set.jpg"
+  },
+  {
+    "id": 101,
+    "slug": "aabha-emerald-anarkali-set",
+    "image": "/images/outfits/aabha-emerald-anarkali-set.png"
   }
 ]

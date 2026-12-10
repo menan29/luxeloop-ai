@@ -1,6 +1,6 @@
 // lib/generate-prompts.ts
 import { writeFileSync } from "fs";
-import { demoCatalog, type Outfit } from "./catalog";
+import { CATALOG, type Outfit } from "./catalog";
 
 const STYLE =
   "Full-length, front-facing standing pose, setting and lighting matching the attached reference photo, " +
@@ -34,6 +34,6 @@ function promptFor(o: Outfit): string {
     .replaceAll('"', "'");
 }
 
-const rows = demoCatalog.map((o) => `${o.slug}.jpg,"${promptFor(o)}"`);
+const rows = CATALOG.map((o) => `${o.slug}.jpg,"${promptFor(o)}"`);
 writeFileSync("prompts.csv", ["filename,prompt", ...rows].join("\n"));
 console.log(`Wrote ${rows.length} prompts to prompts.csv`);

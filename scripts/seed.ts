@@ -1,7 +1,7 @@
 import "dotenv/config"
 import { drizzle } from "drizzle-orm/postgres-js"
 import postgres from "postgres"
-import { demoCatalog } from "../lib/catalog"
+import { CATALOG } from "../lib/catalog"
 import { outfits } from "../lib/db/schema"
 
 const client = postgres(process.env.DATABASE_URL!)
@@ -9,27 +9,27 @@ const db = drizzle(client)
 
 async function seed() {
   try {
-    const values = demoCatalog.map((outfit) => ({
+    const values = CATALOG.map((outfit, index) => ({
       slug: outfit.slug,
       name: outfit.name,
-      brand: outfit.brand,
-      designerHouse: outfit.designer_house,
-      category: outfit.category,
+      brand: outfit.designer,
+      designerHouse: outfit.designer,
+      category: outfit.category.toLowerCase().replaceAll(" ", "-"),
       gender: outfit.gender,
-      occasion: outfit.occasion,
+      occasion: (outfit.occasions[0] ?? "occasion").replaceAll("-", " "),
       occasions: outfit.occasions,
-      vibeTags: outfit.vibe_tags,
+      vibeTags: [outfit.mood],
       color: outfit.color,
       colorPalette: outfit.color_palette,
       fabric: outfit.fabric,
-      sizes: outfit.sizes,
-      pricePerDay: outfit.pricePerDay,
+      sizes: ["XS", "S", "M", "L", "XL"],
+      pricePerDay: outfit.daily_rate,
       dailyRate: outfit.daily_rate,
-      securityDeposit: outfit.security_deposit,
-      rating: outfit.rating,
-      description: outfit.description,
+      securityDeposit: outfit.daily_rate * 2,
+      rating: "4.8",
+      description: `${outfit.name} crafted in ${outfit.fabric} by ${outfit.designer} for ${outfit.occasions.join(", ")}.`,
       image: outfit.image,
-      featured: outfit.featured ?? false,
+      featured: index < 12,
     }))
 
     const inserted = await db

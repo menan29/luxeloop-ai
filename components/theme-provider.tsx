@@ -1,4 +1,5 @@
 "use client"
+/* eslint react-hooks/set-state-in-effect: off -- Synchronize theme state with persisted browser preference on mount. */
 
 import {
   createContext,
